@@ -1,6 +1,12 @@
 name: Validar HTML
+
+# La landing no saca Releases: se trabaja directo en main. Por eso valida
+# también en cada push a main, no solo en pull request.
+
 on:
   pull_request: {}
+  push:
+    branches: [main]
   workflow_dispatch: {}
 permissions:
   contents: read
