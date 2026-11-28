@@ -38,6 +38,16 @@
 .k-flujo a:hover .k-nd{background:var(--ac);color:var(--bg)}
 .k-flujo h3{font-size:1.1rem;margin-bottom:6px}.k-flujo p{color:var(--mu2);font-size:.92rem}
 
+/* video */
+.k-video{width:100%;height:auto;border:1px solid var(--ln);border-radius:var(--r);background:#0b2a4a;box-shadow:0 30px 70px -30px var(--sh)}
+.k-caps{list-style:none;margin:16px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.k-caps button{min-height:44px;padding:0 14px;border:1px solid var(--ln);border-radius:999px;background:var(--sf);color:var(--ink);font:600 .9rem var(--f);cursor:pointer}
+.k-caps button:hover{border-color:var(--ac)}
+.k-caps span{color:var(--mu2);font-weight:400;font-family:var(--m)}
+.k-vlink{margin-top:14px}
+.k-vlink button{min-height:44px;padding:0 14px;border:1px solid var(--ln);border-radius:999px;background:none;color:var(--ac);font:600 .9rem var(--f);cursor:pointer}
+.k-vlink button:hover{border-color:var(--ac)}
+
 /* pestañas */
 .k-tabs{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--ln);margin-bottom:32px;scrollbar-width:none}
 .k-tabs button{flex:none;min-height:48px;padding:0 18px;background:none;border:0;border-bottom:3px solid transparent;color:var(--mu);font:600 .95rem var(--f);cursor:pointer;transition:color .15s,border-color .15s}

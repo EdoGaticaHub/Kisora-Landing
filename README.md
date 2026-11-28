@@ -18,6 +18,16 @@ DNS de kisora.cl: registros A a 185.199.108.153, 185.199.109.153, 185.199.110.15
 
 `desplegar.sh` (crea `kisora-web.zip`) y `Caddyfile.ejemplo` (bloque de Caddy sobre `/var/www/kisora`) son una alternativa de servidor propio; **no se usan para kisora.cl**.
 
+## Video de la portada
+
+`video/kisora.mp4` (sin audio, con los rótulos quemados), su `poster.webp` y
+`capitulos.vtt` los genera `grabar_video.js` con Playwright y ffmpeg, grabando
+la plataforma real con el proyecto de ejemplo. El `.webm` intermedio no se
+versiona. Para rehacerlo, las instrucciones están en la cabecera del script;
+hay que levantar Kisora sobre una base desechable y pasarle el token de sesión.
+Si cambian los tiempos, `video/capitulos.json` trae los nuevos: los mismos
+segundos van en los `data-seg` de `index.html`.
+
 ## Legal
 
 `legal/` (términos, privacidad, licencia) ya no es borrador: son los textos publicados, generados desde `legal-md/` con `utilidades_legal.py`. Falta la revisión de un abogado. Las tres páginas llevan `noindex`.

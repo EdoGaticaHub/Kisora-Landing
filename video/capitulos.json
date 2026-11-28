@@ -1,0 +1,33 @@
+{
+  "duracion": 109.834,
+  "capitulos": [
+    {
+      "nombre": "Mi jornada",
+      "inicio": 0
+    },
+    {
+      "nombre": "Compras y bodega",
+      "inicio": 10.638
+    },
+    {
+      "nombre": "Proyectos",
+      "inicio": 36.714
+    },
+    {
+      "nombre": "Logística",
+      "inicio": 58.078
+    },
+    {
+      "nombre": "Pagos",
+      "inicio": 69.779
+    },
+    {
+      "nombre": "Personal",
+      "inicio": 81.912
+    },
+    {
+      "nombre": "Carta Gantt",
+      "inicio": 93.462
+    }
+  ]
+}

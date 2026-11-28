@@ -47,3 +47,18 @@
   a.setAttribute("aria-label", v === "empresas" ? "Ingresar a tu cuenta de empresa" : "Ingresar a tu cuenta de independiente");
   m.replaceWith(a);
 })();
+
+// Capítulos del video: el botón salta al minuto y lo deja andando. Con
+// preload="none" el salto tiene que esperar a los metadatos del archivo.
+(function () {
+  var v = document.getElementById("vid"); if (!v) return;
+  function saltar(seg) {
+    if (v.readyState >= 1) v.currentTime = seg;
+    else v.addEventListener("loadedmetadata", function () { v.currentTime = seg; }, { once: true });
+    v.scrollIntoView({ block: "center" });
+    var p = v.play(); if (p) p.catch(function () {});
+  }
+  [].forEach.call(document.querySelectorAll(".k-cap"), function (b) {
+    b.addEventListener("click", function () { saltar(parseFloat(b.getAttribute("data-seg")) || 0); });
+  });
+})();
