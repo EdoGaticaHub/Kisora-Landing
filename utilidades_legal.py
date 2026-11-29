@@ -30,6 +30,7 @@ PLANTILLA = """<!DOCTYPE html>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
 <header class="mast"><div class="c"><a class="marca" href="/"><img class="solo-osc" src="/img/logo-horizontal-reverso.svg" width="112" height="30" alt="Kisora"><img class="solo-cla" src="/img/logo-horizontal.svg" width="112" height="30" alt=""></a><a class="btn s" href="/">Volver al inicio</a></div></header>
+<div class="aviso-beta" role="note"><span class="aviso-tag">Beta</span><span>Las funciones y el diseño pueden cambiar.</span></div>
 <main id="contenido"><section class="legal"><div class="c">
 <nav class="crumb" aria-label="Ruta"><a href="/">Inicio</a> &gt; <span>Legal</span> &gt; <span aria-current="page">{nombre}</span></nav>
 <h1>{titulo}</h1>
@@ -38,7 +39,15 @@ PLANTILLA = """<!DOCTYPE html>
 {cuerpo}
 <nav class="cruce" aria-label="Otros documentos legales"><h2>Otros documentos legales</h2><ul>{cruce}</ul></nav>
 </div></section></main>
-<footer class="pie"><div class="c"><p class="copy">© 2026 Kisora. Todos los derechos reservados.</p></div></footer>
+<footer class="pie">
+  <div class="c pg">
+    <div><strong>Kisora</strong><p class="mu">Gestión de obras para constructoras</p></div>
+    <div><h3>Producto</h3><a href="/#plataforma">Plataforma</a><a href="/guias/">Guías</a><a href="https://clientes.kisora.cl/empresas">Ingreso empresas</a><a href="https://clientes.kisora.cl/individual">Ingreso independientes</a></div>
+    <div><h3>Legal</h3><a href="/legal/terminos.html">Términos de servicio</a><a href="/legal/privacidad.html">Política de privacidad</a><a href="/legal/licencia.html">Licencia de uso</a></div>
+    <div><h3>Contacto</h3><a href="mailto:kisora.contacto@zohomail.com">Contacto</a><span>Chile</span></div>
+  </div>
+  <div class="c"><p class="copy">© 2026 Kisora. Todos los derechos reservados.</p></div>
+</footer>
 </body>
 </html>
 """
