@@ -42,7 +42,7 @@ PLANTILLA = """<!DOCTYPE html>
 <footer class="pie">
   <div class="c pg">
     <div><strong>Kisora</strong><p class="mu">Gestión de obras para constructoras</p></div>
-    <div><h3>Producto</h3><a href="/#plataforma">Plataforma</a><a href="/guias/">Guías</a><a href="https://clientes.kisora.cl/empresas">Ingreso empresas</a><a href="https://clientes.kisora.cl/individual">Ingreso independientes</a></div>
+    <div><h3>Producto</h3><a href="/#plataforma">Plataforma</a><a href="/guias/">Guías</a><a href="https://clientes.kisora.cl/">Ingresar</a></div>
     <div><h3>Legal</h3><a href="/legal/terminos.html">Términos de servicio</a><a href="/legal/privacidad.html">Política de privacidad</a><a href="/legal/licencia.html">Licencia de uso</a></div>
     <div><h3>Contacto</h3><a href="mailto:kisora.contacto@zohomail.com">Contacto</a><span>Chile</span></div>
   </div>
