@@ -40,8 +40,21 @@
   <input id="nombres" name="nombres" type="text" autocomplete="given-name">
   <label for="apellidos">Apellidos <span class="mu">(opcional)</span></label>
   <input id="apellidos" name="apellidos" type="text" autocomplete="family-name">
-  <label for="empresa">Empresa u obra <span class="mu">(opcional; déjalo en blanco si trabajas por tu cuenta)</span></label>
+  <fieldset id="fs-tipo">
+    <legend>Tipo de cuenta</legend>
+    <label><input type="radio" name="tipo" value="empresa" checked> Empresa / constructora</label>
+    <label><input type="radio" name="tipo" value="individual"> Independiente / por mi cuenta</label>
+  </fieldset>
+  <label for="empresa" id="label-empresa">Nombre de empresa u obra <span class="mu">(opcional)</span></label>
   <input id="empresa" name="empresa" type="text" autocomplete="organization">
+  <label for="razon_social" id="lbl-razon" class="campo-empresa">Razón social <span class="mu">(opcional)</span></label>
+  <input id="razon_social" name="razon_social" type="text" class="campo-empresa">
+  <label for="rut_empresa" id="lbl-rut" class="campo-empresa">RUT empresa <span class="mu">(opcional)</span></label>
+  <input id="rut_empresa" name="rut_empresa" type="text" class="campo-empresa" placeholder="12.345.678-5" autocomplete="off">
+  <label for="giro" id="lbl-giro" class="campo-empresa">Giro <span class="mu">(opcional)</span></label>
+  <input id="giro" name="giro" type="text" class="campo-empresa">
+  <label for="direccion_empresa" id="lbl-dir" class="campo-empresa">Dirección <span class="mu">(opcional)</span></label>
+  <input id="direccion_empresa" name="direccion_empresa" type="text" class="campo-empresa">
   <input class="trampa" name="web" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
   <button class="btn p" type="submit">Crear mi prueba</button>
   <p id="estado" role="status" aria-live="polite"></p>

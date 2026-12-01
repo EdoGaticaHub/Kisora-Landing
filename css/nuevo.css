@@ -116,3 +116,13 @@ h2.tag{font:700 .75rem/1.3 var(--m);max-width:none;margin-bottom:14px}
 
 /* Tarjetas con marco y filo de acento (inicio y por-que-kisora.html) */
 .k-mod>div,.fn{border:1px solid var(--btn-ln);border-top:3px solid var(--ac);box-shadow:0 24px 50px -34px var(--sh)}
+
+/* Formulario de alta: tipo de cuenta y campos de empresa */
+#fs-tipo{border:0;padding:0;margin-top:12px}
+#fs-tipo legend{font-weight:600;margin-bottom:8px}
+#fs-tipo label{display:flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;color:var(--ink)}
+#fs-tipo input[type=radio]{width:20px;height:20px;accent-color:var(--g)}
+.campo-empresa{display:none}
+.campo-empresa.visible{display:block}
+input.campo-empresa.visible{display:block;min-height:46px;padding:0 14px;border-radius:12px;border:1px solid var(--ln);background:var(--sf);color:var(--ink);font:inherit;width:100%}
+label.campo-empresa.visible{font-weight:600;margin-top:12px}
