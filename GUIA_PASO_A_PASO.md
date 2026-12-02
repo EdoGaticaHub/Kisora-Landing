@@ -45,7 +45,7 @@ sudo python3 -m utilidades.restaurar
 Verificar que el sistema sigue funcionando (debe dar 200 o 302):
 
 ```bash
-curl -s -o /dev/null -w "%{http_code}" https://app.kisora.cl
+curl -s -o /dev/null -w "%{http_code}" https://clientes.kisora.cl
 ```
 
 **Si falla**, leer el error. Los más comunes:
@@ -282,7 +282,7 @@ cfg = {"servidor": "smtp.zoho.com", "puerto": 587,
        "usuario": "contacto@kisora.cl", "clave": "<CLAVE>",
        "remitente": "Kisora <contacto@kisora.cl>",
        "firma": "Eduardo Gatica Guzmán", "soporte": "contacto@kisora.cl",
-       "url_base": "https://app.kisora.cl"}
+       "url_base": "https://clientes.kisora.cl"}
 json.dump(cfg, open("/etc/kisora/smtp.json", "w", encoding="utf-8"), ensure_ascii=False, indent=2)
 '
 ```
@@ -391,7 +391,7 @@ rm -f ~/pdfcraft-web-<ver>.zip ~/SHA256SUMS.txt
 
 **Android:**
 
-1. Chrome → `https://app.kisora.cl`
+1. Chrome → `https://clientes.kisora.cl`
 2. Flujo completo: login → crear obra → OC → aprobar → despacho → recepción → pago.
 3. Probar con cargo Administración y con cargo Chofer (ver «Mis viajes»).
 4. PWA: menú ⋮ → «Agregar a pantalla de inicio» → abrir desde el ícono.
