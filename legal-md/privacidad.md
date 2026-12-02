@@ -27,7 +27,7 @@ Esta Política se rige por:
 ### 3.1 Datos del sitio web (kisora.cl)
 - Datos de navegación: dirección IP, tipo de navegador, páginas visitadas, fecha y hora de acceso.
 - Datos del formulario de contacto: nombre, correo electrónico, empresa, mensaje.
-- Datos de la solicitud de prueba (probar.html): correo electrónico (obligatorio), y nombre y empresa u obra (opcionales).
+- Datos de la solicitud de prueba (probar.html): correo electrónico y tipo de cuenta; nombres y apellidos (obligatorios para independientes); y, para empresas, nombre comercial, razón social y RUT (obligatorios), giro y dirección (opcionales).
 - Para aplicar el descuento por participar en la beta, Kisora guarda un hash del correo de la prueba (no el correo).
 - Kisora no usa cookies de terceros, publicidad ni analítica en su sitio web.
 
