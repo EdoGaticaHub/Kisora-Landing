@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Probar gratis: software de gestión de obras para constructoras | Kisora</title>
-<meta name="description" content="Prueba gratis el software de gestión de obras para constructoras de Chile. Crea tu cuenta de Kisora en minutos; solo necesitas un correo.">
+<meta name="description" content="Prueba gratis el software de gestión de obras para constructoras e independientes de Chile. Crea tu cuenta de Kisora en minutos.">
 <meta name="keywords" content="gestión de obras, constructora, Chile, compras, bodega, proyectos, logística, pagos, personal, vivienda social, obra pública, DS 49, DS 75">
 <link rel="canonical" href="https://kisora.cl/probar.html">
 <meta name="theme-color" content="#F4F4F1">
@@ -13,7 +13,7 @@
 <meta property="og:locale" content="es_CL">
 <meta property="og:site_name" content="Kisora">
 <meta property="og:title" content="Probar gratis: software de gestión de obras para constructoras | Kisora">
-<meta property="og:description" content="Prueba gratis el software de gestión de obras para constructoras de Chile. Crea tu cuenta de Kisora en minutos; solo necesitas un correo.">
+<meta property="og:description" content="Prueba gratis el software de gestión de obras para constructoras e independientes de Chile. Crea tu cuenta de Kisora en minutos.">
 <meta property="og:url" content="https://kisora.cl/probar.html">
 <meta property="og:image" content="https://kisora.cl/img/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -32,29 +32,32 @@
 <div class="pb-form">
 <span class="tag">Prueba de 90 días</span>
 <h1>Prueba Kisora con tus obras</h1>
-<p class="lead">Uso completo, sin tarjeta. Solo necesitas un correo: el resto es opcional, también si trabajas por tu cuenta y no tienes empresa.</p>
+<p class="lead">Uso completo, sin tarjeta. Regístrate como empresa o como independiente.</p>
 <form id="alta" class="form" novalidate>
   <label for="correo">Correo <span class="mu">(obligatorio)</span></label>
   <input id="correo" name="correo" type="email" required autocomplete="email" aria-describedby="estado" placeholder="nombre@correo.cl">
-  <label for="nombres">Nombres <span class="mu">(opcional)</span></label>
-  <input id="nombres" name="nombres" type="text" autocomplete="given-name">
-  <label for="apellidos">Apellidos <span class="mu">(opcional)</span></label>
-  <input id="apellidos" name="apellidos" type="text" autocomplete="family-name">
+  <label for="nombres">Nombres <span class="mu" id="requisito-nombres">(opcional)</span></label>
+  <input id="nombres" name="nombres" type="text" autocomplete="given-name" aria-describedby="estado">
+  <label for="apellidos">Apellidos <span class="mu" id="requisito-apellidos">(opcional)</span></label>
+  <input id="apellidos" name="apellidos" type="text" autocomplete="family-name" aria-describedby="estado">
   <fieldset id="fs-tipo">
     <legend>Tipo de cuenta</legend>
     <label><input type="radio" name="tipo" value="empresa" checked> Empresa / constructora</label>
     <label><input type="radio" name="tipo" value="individual"> Independiente / por mi cuenta</label>
   </fieldset>
-  <label for="empresa" id="label-empresa">Nombre de empresa u obra <span class="mu">(opcional)</span></label>
-  <input id="empresa" name="empresa" type="text" autocomplete="organization">
-  <label for="razon_social" id="lbl-razon" class="campo-empresa">Razón social <span class="mu">(opcional)</span></label>
-  <input id="razon_social" name="razon_social" type="text" class="campo-empresa">
-  <label for="rut_empresa" id="lbl-rut" class="campo-empresa">RUT empresa <span class="mu">(opcional)</span></label>
-  <input id="rut_empresa" name="rut_empresa" type="text" class="campo-empresa" placeholder="12.345.678-5" autocomplete="off">
-  <label for="giro" id="lbl-giro" class="campo-empresa">Giro <span class="mu">(opcional)</span></label>
-  <input id="giro" name="giro" type="text" class="campo-empresa">
-  <label for="direccion_empresa" id="lbl-dir" class="campo-empresa">Dirección <span class="mu">(opcional)</span></label>
-  <input id="direccion_empresa" name="direccion_empresa" type="text" class="campo-empresa">
+  <fieldset id="datos-empresa">
+    <legend>Datos de la empresa</legend>
+    <label for="empresa">Nombre comercial <span class="mu">(obligatorio)</span></label>
+    <input id="empresa" name="empresa" type="text" required autocomplete="organization" aria-describedby="estado">
+    <label for="razon_social">Razón social <span class="mu">(obligatorio)</span></label>
+    <input id="razon_social" name="razon_social" type="text" required aria-describedby="estado">
+    <label for="rut_empresa">RUT empresa <span class="mu">(obligatorio)</span></label>
+    <input id="rut_empresa" name="rut_empresa" type="text" required placeholder="12.345.678-5" autocomplete="off" aria-describedby="estado">
+    <label for="giro">Giro <span class="mu">(opcional)</span></label>
+    <input id="giro" name="giro" type="text">
+    <label for="direccion_empresa">Dirección <span class="mu">(opcional)</span></label>
+    <input id="direccion_empresa" name="direccion_empresa" type="text">
+  </fieldset>
   <input class="trampa" name="web" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
   <button class="btn p" type="submit">Crear mi prueba</button>
   <p id="estado" role="status" aria-live="polite"></p>
