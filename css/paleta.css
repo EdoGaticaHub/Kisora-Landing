@@ -10,7 +10,7 @@
   --d1:#FAFAF8;--d2:#F4F4F1;--sh:#1C1F2344;
   --btn-ln:#757B85;--hz2:#23262B;
   --ov0:#1C1F2326;--ov1:#1C1F23dd;
-  --bandac:#E59343;
+  --bandac:#E59343;--rj:#B4442F;
   --tint:linear-gradient(135deg,#2456D622,#E5934322)
 }
 :root[data-tema=oscuro]{
@@ -24,6 +24,6 @@
   --d1:#202327;--d2:#16181B;--sh:#000;
   --btn-ln:#707985;--hz2:#23262B;
   --ov0:#16181B33;--ov1:#16181Bee;
-  --bandac:#E59343;
+  --bandac:#E59343;--rj:#C25B4E;
   --tint:linear-gradient(180deg,#0000,#16181B55)
 }
