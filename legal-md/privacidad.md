@@ -9,7 +9,7 @@
 **Eduardo Gatica Guzmán**
 RUT: 19.105.683-3
 Domicilio: Pasaje 12 Poniente A N° 0310, Talca, Región del Maule, Chile
-Correo de contacto: kisora.contacto@zohomail.com
+Correo de contacto: contacto@kisora.cl
 
 Kisora actúa como **responsable** del tratamiento para los datos de las cuentas de usuario, los datos de navegación del sitio web kisora.cl y las opiniones que los usuarios envían dentro del sistema.
 
@@ -98,9 +98,10 @@ Los datos son tratados por los siguientes proveedores de infraestructura, en cal
 | Proveedor | Servicio | Ubicación de los datos |
 |---|---|---|
 | **Oracle Cloud** (Oracle Corporation) | Servidores donde se aloja Kisora | Región sa-santiago-1 (Santiago, Chile) |
-| **Cloudflare, Inc.** | DNS y protección DDoS | Red global (puede tratar IP y cabeceras HTTP en sus puntos de presencia) |
+| **Cloudflare, Inc.** | DNS, protección DDoS y reenvío del correo de contacto | Red global (puede tratar IP y cabeceras HTTP en sus puntos de presencia) |
 | **Google LLC** (cuando se implemente) | Google Maps; acceso a Google Drive con consentimiento | EE.UU. y otros países |
-| **Zoho Corporation** (cuando se implemente) | Correo electrónico del Proveedor | India, EE.UU. y otros países |
+| **Zoho Corporation** | Buzón donde el Proveedor recibe el correo de contacto | India, EE.UU. y otros países |
+| **Brevo (Sendinblue SAS)** | Envío del correo transaccional del Proveedor (avisos y enlaces de alta) | Francia y Unión Europea |
 
 El Proveedor exige a cada sub-encargado estándares de seguridad equivalentes a los establecidos en esta Política.
 
@@ -109,7 +110,7 @@ El Proveedor exige a cada sub-encargado estándares de seguridad equivalentes a 
 Los servidores principales de Kisora están en **Chile** (Oracle Cloud, región Santiago). Sin embargo, ciertos proveedores de infraestructura operan fuera de Chile:
 
 - **Cloudflare:** puede tratar datos de tráfico (IP, cabeceras HTTP) en sus puntos de presencia globales.
-- **Google y Zoho** (cuando se implementen): operan desde EE.UU., India y otros países.
+- **Google** (cuando se implemente) y **Zoho**: operan desde EE.UU., India y otros países. **Brevo** opera desde la Unión Europea.
 
 Desde el 1 de diciembre de 2026 (Ley 21.719), las transferencias internacionales se realizan bajo una de estas bases:
 a) El país de destino ofrece un nivel adecuado de protección según la Agencia de Protección de Datos Personales.
@@ -131,7 +132,7 @@ Usted tiene los siguientes derechos sobre sus datos personales:
 | **Portabilidad** (desde 01-dic-2026) | Recibir sus datos en formato estructurado y de uso común |
 | **Bloqueo** (desde 01-dic-2026) | Solicitar la suspensión temporal del tratamiento |
 
-**Cómo ejercer sus derechos:** Envíe un correo a kisora.contacto@zohomail.com indicando su nombre, RUT, el derecho que desea ejercer y una descripción de su solicitud. Responderemos en un plazo máximo de **30 días hábiles**.
+**Cómo ejercer sus derechos:** Envíe un correo a contacto@kisora.cl indicando su nombre, RUT, el derecho que desea ejercer y una descripción de su solicitud. Responderemos en un plazo máximo de **30 días hábiles**.
 
 Si el dato personal fue cargado por la empresa donde usted trabaja, debe dirigir su solicitud primero a esa empresa, ya que ella es la responsable del tratamiento. Kisora cooperará con la empresa para atender su solicitud.
 
@@ -160,7 +161,7 @@ Estas medidas son razonables y proporcionales al tipo de datos tratados. Ningún
 ### Sitio web (kisora.cl)
 Kisora **no usa cookies** en su sitio web público. No hay cookies de publicidad, seguimiento, analítica ni de terceros.
 
-### Aplicación web (app.kisora.cl)
+### Aplicación web (clientes.kisora.cl)
 El Software usa únicamente:
 
 - **Cookie de sesión:** Identifica al usuario durante su sesión activa. HttpOnly, SameSite=Strict, Secure. Se elimina al cerrar sesión.
@@ -185,4 +186,4 @@ Los cambios se publicarán en kisora.cl/legal/privacidad.html con la fecha de ú
 *Esta Política se aplica junto con los Términos de Servicio y el Contrato de Licencia de Uso de Kisora.*
 
 *Kisora — Control de obras para constructoras*
-*kisora.cl · kisora.contacto@zohomail.com*
+*kisora.cl · contacto@kisora.cl*

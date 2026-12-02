@@ -44,7 +44,7 @@ PLANTILLA = """<!DOCTYPE html>
     <div><strong>Kisora</strong><p class="mu">Gestión de obras para constructoras</p></div>
     <div><h3>Producto</h3><a href="/#plataforma">Plataforma</a><a href="/guias/">Guías</a><a href="https://clientes.kisora.cl/">Ingresar</a></div>
     <div><h3>Legal</h3><a href="/legal/terminos.html">Términos de servicio</a><a href="/legal/privacidad.html">Política de privacidad</a><a href="/legal/licencia.html">Licencia de uso</a></div>
-    <div><h3>Contacto</h3><a href="mailto:kisora.contacto@zohomail.com">Contacto</a><span>Chile</span></div>
+    <div><h3>Contacto</h3><a href="mailto:contacto@kisora.cl">Contacto</a><span>Chile</span></div>
   </div>
   <div class="c"><p class="copy">© 2026 Kisora. Todos los derechos reservados.</p></div>
 </footer>
@@ -54,7 +54,7 @@ PLANTILLA = """<!DOCTYPE html>
 
 for k in DOCS:
     md = (RAIZ / "legal-md" / f"{k}.md").read_text(encoding="utf-8")
-    md = md.replace("[POR DEFINIR: fecha de publicación]", FECHA).replace("contacto@kisora.cl", "kisora.contacto@zohomail.com")
+    md = md.replace("[POR DEFINIR: fecha de publicación]", FECHA)
     md = re.sub(r"^\*\*Última actualización:\*\*.*$", "", md, flags=re.M)
     md = re.sub(r"^---\s*$", "", md, flags=re.M)
     md = re.sub(r"([^\n-][^\n]*)\n(- )", r"\1\n\n\2", md)  # lista pegada al párrafo
