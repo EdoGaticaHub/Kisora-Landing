@@ -53,10 +53,10 @@
     <input id="razon_social" name="razon_social" type="text" required aria-describedby="estado">
     <label for="rut_empresa">RUT empresa <span class="mu">(obligatorio)</span></label>
     <input id="rut_empresa" name="rut_empresa" type="text" required placeholder="12.345.678-5" autocomplete="off" aria-describedby="estado">
-    <label for="giro">Giro <span class="mu">(opcional)</span></label>
-    <input id="giro" name="giro" type="text">
-    <label for="direccion_empresa">Dirección <span class="mu">(opcional)</span></label>
-    <input id="direccion_empresa" name="direccion_empresa" type="text">
+    <label for="giro">Giro <span class="mu">(obligatorio)</span></label>
+    <input id="giro" name="giro" type="text" required aria-describedby="estado">
+    <label for="direccion_empresa">Dirección <span class="mu">(obligatorio)</span></label>
+    <input id="direccion_empresa" name="direccion_empresa" type="text" required autocomplete="street-address" aria-describedby="estado">
   </fieldset>
   <input class="trampa" name="web" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
   <button class="btn p" type="submit">Crear mi prueba</button>
