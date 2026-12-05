@@ -116,6 +116,10 @@ details p{color:var(--mu2);padding-bottom:16px;max-width:65ch}
 .form .btn{margin-top:20px;justify-content:center;cursor:pointer}.form .btn:disabled{opacity:.6}
 .trampa{position:absolute;left:-999px;height:0;opacity:0}
 #estado{min-height:1.6em;color:var(--ok)}#estado.err{color:var(--wn)}
+.ast{color:var(--wn);font-weight:700}
+.form input[type=file]{padding:10px 14px;min-height:46px;max-width:100%}
+#doc-estado{min-height:1.4em;margin:0;color:var(--ok);font-size:.9rem}#doc-estado.err{color:var(--wn)}
+#fs-tipo,#datos-empresa{min-width:0}
 
 /* tema: dark por defecto; cada captura/maqueta se muestra en el tema contrario */
 :root:not([data-tema=claro]) .solo-cla,:root[data-tema=claro] .solo-osc{display:none!important}

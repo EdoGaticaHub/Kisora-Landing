@@ -9,7 +9,7 @@
 **Eduardo Gatica Guzmán**
 RUT: 19.105.683-3
 Domicilio: Pasaje 12 Poniente A N° 0310, Talca, Región del Maule, Chile
-Correo de contacto: kisora.contacto@zohomail.com
+Correo de contacto: soporte@kisora.cl
 
 Kisora actúa como **responsable** del tratamiento para los datos de las cuentas de usuario, los datos de navegación del sitio web kisora.cl y las opiniones que los usuarios envían dentro del sistema.
 
@@ -131,7 +131,7 @@ Usted tiene los siguientes derechos sobre sus datos personales:
 | **Portabilidad** (desde 01-dic-2026) | Recibir sus datos en formato estructurado y de uso común |
 | **Bloqueo** (desde 01-dic-2026) | Solicitar la suspensión temporal del tratamiento |
 
-**Cómo ejercer sus derechos:** Envíe un correo a kisora.contacto@zohomail.com indicando su nombre, RUT, el derecho que desea ejercer y una descripción de su solicitud. Responderemos en un plazo máximo de **30 días hábiles**.
+**Cómo ejercer sus derechos:** Envíe un correo a soporte@kisora.cl indicando su nombre, RUT, el derecho que desea ejercer y una descripción de su solicitud. Responderemos en un plazo máximo de **30 días hábiles**.
 
 Si el dato personal fue cargado por la empresa donde usted trabaja, debe dirigir su solicitud primero a esa empresa, ya que ella es la responsable del tratamiento. Kisora cooperará con la empresa para atender su solicitud.
 
@@ -185,4 +185,4 @@ Los cambios se publicarán en kisora.cl/legal/privacidad.html con la fecha de ú
 *Esta Política se aplica junto con los Términos de Servicio y el Contrato de Licencia de Uso de Kisora.*
 
 *Kisora — Control de obras para constructoras*
-*kisora.cl · kisora.contacto@zohomail.com*
+*kisora.cl · soporte@kisora.cl*

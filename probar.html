@@ -26,7 +26,7 @@
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
-<header class="mast"><div class="c"><a class="marca" href="/"><img class="solo-osc" src="/img/logo-horizontal-reverso.svg" width="112" height="30" alt="Kisora"><img class="solo-cla" src="/img/logo-horizontal.svg" width="112" height="30" alt=""></a><a class="btn s" href="https://clientes.kisora.cl/">Ya tengo cuenta</a><a class="btn s" href="/">Volver al inicio</a></div></header>
+<header class="mast"><div class="c"><a class="marca" href="/"><img class="solo-osc" src="/img/logo-horizontal-reverso.svg" width="112" height="30" alt="Kisora"><img class="solo-cla" src="/img/logo-horizontal.svg" width="112" height="30" alt=""></a><a class="btn s" href="https://clientes.kisora.cl/">Ya tengo cuenta</a><a class="btn s" href="https://clientes.kisora.cl/?recuperar=1">Recuperar acceso</a><a class="btn s" href="/">Volver al inicio</a></div></header>
 <div class="aviso-beta" role="note"><span class="aviso-tag">Beta</span><span>Las funciones y el diseño pueden cambiar.</span></div>
 <main id="contenido"><section class="probar"><div class="c pb">
 <div class="pb-form">
@@ -34,11 +34,11 @@
 <h1>Prueba Kisora con tus obras</h1>
 <p class="lead">Uso completo, sin tarjeta. Regístrate como empresa o como independiente.</p>
 <form id="alta" class="form" novalidate>
-  <label for="correo">Correo <span class="mu">(obligatorio)</span></label>
+  <label for="correo">Correo <span class="ast" aria-hidden="true">*</span></label>
   <input id="correo" name="correo" type="email" required autocomplete="email" aria-describedby="estado" placeholder="nombre@correo.cl">
-  <label for="nombres">Nombres <span class="mu" id="requisito-nombres">(opcional)</span></label>
+  <label for="nombres">Nombres <span class="ast" id="ast-nombres" aria-hidden="true" hidden>*</span></label>
   <input id="nombres" name="nombres" type="text" autocomplete="given-name" aria-describedby="estado">
-  <label for="apellidos">Apellidos <span class="mu" id="requisito-apellidos">(opcional)</span></label>
+  <label for="apellidos">Apellidos <span class="ast" id="ast-apellidos" aria-hidden="true" hidden>*</span></label>
   <input id="apellidos" name="apellidos" type="text" autocomplete="family-name" aria-describedby="estado">
   <fieldset id="fs-tipo">
     <legend>Tipo de cuenta</legend>
@@ -47,23 +47,28 @@
   </fieldset>
   <fieldset id="datos-empresa">
     <legend>Datos de la empresa</legend>
-    <label for="empresa">Nombre comercial <span class="mu">(obligatorio)</span></label>
+    <label for="doc">Cargar un documento de la empresa (opcional)</label>
+    <input id="doc" type="file" accept=".pdf,.docx,.xlsx" aria-describedby="doc-estado">
+    <p class="nota" id="doc-aviso">PDF, DOCX o XLSX de hasta 2 MB. Leemos el documento para proponerte los datos y no lo guardamos. Revisa los datos propuestos antes de enviar.</p>
+    <p id="doc-estado" role="status" aria-live="polite"></p>
+    <label for="empresa">Nombre comercial <span class="ast" aria-hidden="true">*</span></label>
     <input id="empresa" name="empresa" type="text" required autocomplete="organization" aria-describedby="estado">
-    <label for="razon_social">Razón social <span class="mu">(obligatorio)</span></label>
+    <label for="razon_social">Razón social <span class="ast" aria-hidden="true">*</span></label>
     <input id="razon_social" name="razon_social" type="text" required aria-describedby="estado">
-    <label for="rut_empresa">RUT empresa <span class="mu">(obligatorio)</span></label>
+    <label for="rut_empresa">RUT empresa <span class="ast" aria-hidden="true">*</span></label>
     <input id="rut_empresa" name="rut_empresa" type="text" required placeholder="12.345.678-5" autocomplete="off" aria-describedby="estado">
-    <label for="giro">Giro <span class="mu">(obligatorio)</span></label>
+    <label for="giro">Giro <span class="ast" aria-hidden="true">*</span></label>
     <input id="giro" name="giro" type="text" required aria-describedby="estado">
-    <label for="direccion_empresa">Dirección <span class="mu">(obligatorio)</span></label>
+    <label for="direccion_empresa">Dirección <span class="ast" aria-hidden="true">*</span></label>
     <input id="direccion_empresa" name="direccion_empresa" type="text" required autocomplete="street-address" aria-describedby="estado">
   </fieldset>
   <input class="trampa" name="web" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <p class="nota" id="nota-obl">* Los campos marcados con asterisco son obligatorios.</p>
   <button class="btn p" type="submit">Crear mi prueba</button>
   <p id="estado" role="status" aria-live="polite"></p>
   <p class="nota">Te enviaremos un enlace para confirmar tu correo y crear tu prueba. Al usar Kisora aceptas los <a href="/legal/terminos.html">Términos de servicio</a> y la <a href="/legal/privacidad.html">Política de privacidad</a>.</p>
 </form>
-<noscript><p class="nota">Este formulario necesita JavaScript. Escríbenos a kisora.contacto@zohomail.com.</p></noscript>
+<noscript><p class="nota">Este formulario necesita JavaScript. Escríbenos a soporte@kisora.cl.</p></noscript>
 </div>
 <div class="pb-vis">
 <div class="win"><img class="solo-osc" src="/img/hero-panel.svg" width="1100" height="620" alt="Panel Mi jornada con avisos de facturas vencidas, órdenes por recibir y avance por obra"><img class="solo-cla" src="/img/hero-panel-oscuro.svg" width="1100" height="620" alt=""></div>
@@ -74,9 +79,9 @@
 <footer class="pie">
   <div class="c pg">
     <div><strong>Kisora</strong><p class="mu">Gestión de obras para constructoras</p></div>
-    <div><h3>Producto</h3><a href="/#plataforma">Plataforma</a><a href="/guias/">Guías</a><a href="https://clientes.kisora.cl/">Ingresar</a></div>
+    <div><h3>Producto</h3><a href="/#plataforma">Plataforma</a><a href="/guias/">Guías</a><a href="https://clientes.kisora.cl/">Ingresar</a><a href="https://clientes.kisora.cl/?recuperar=1">Recuperar acceso</a></div>
     <div><h3>Legal</h3><a href="/legal/terminos.html">Términos de servicio</a><a href="/legal/privacidad.html">Política de privacidad</a><a href="/legal/licencia.html">Licencia de uso</a></div>
-    <div><h3>Contacto</h3><a href="mailto:kisora.contacto@zohomail.com">Contacto</a><span>Chile</span></div>
+    <div><h3>Contacto</h3><a href="mailto:soporte@kisora.cl">Contacto</a><span>Chile</span></div>
   </div>
   <div class="c"><p class="copy">© 2026 Kisora. Todos los derechos reservados.</p></div>
 </footer>
