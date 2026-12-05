@@ -122,4 +122,4 @@ d) No cargar datos sensibles (salud, afiliación sindical, datos biométricos) s
 ---
 
 *Kisora — Control de obras para constructoras*
-*kisora.cl · kisora.contacto@zohomail.com*
+*kisora.cl · soporte@kisora.cl*

@@ -39,7 +39,7 @@ Plan `beta` (el de hoy): 90 días de prueba, 30 de gracia y 60 de solo lectura (
 ## Antes de anunciar (pendientes)
 
 - [ ] **Consejo UX combinado (25-11-2026):** hecho el Doc A (CSS: paleta V3 unificada con la app, solo Inter sin Bricolage, radios 8/12 px, claro como valor base; `js/tema.js` sigue el tema del sistema si no hay preferencia guardada). Pendiente el Doc C (HTML): «Módulos» → «Tipos de obra», siglas de decreto expandidas, condensar secciones (#flujo, #terreno, funciones+integraciones), pricing visible antes del FAQ, narrativa de marca. Detalle en `Kisora-VSC/docs/ROADMAP.md` › Fase J › «Interfaz y landing».
-- [ ] Buzón de contacto: hoy `legal/` y `probar.html` usan `kisora.contacto@zohomail.com`; migrar a `contacto@kisora.cl` cuando exista (cambiar en `utilidades_legal.py` y `probar.html`).
+- [x] Buzón de contacto: `soporte@kisora.cl` (Zoho) en `legal/`, `legal-md/`, `probar.html`, `index.html` y pies; el reemplazo en `utilidades_legal.py` mantiene `contacto@kisora.cl` → `soporte@kisora.cl`.
 - [ ] Revisión de abogado de `legal/` (publicado, pero sin revisar por abogado).
 - [ ] Planes y pago: la landing publica Starter $49.000, Profesional $89.000 y Empresa $149.000 al mes (CLP, más IVA; tabla de `docs/ROADMAP.md` › «Precios decididos»). Los límites de proyectos activos y almacenamiento y el «soporte prioritario» aún no los aplica el producto; el tope de usuarios es `tope.json` (hoy 5). Falta la pasarela de pago, aún sin elegir; el monto del descuento beta se informa al abrir la venta.
 - [ ] «Servidores: Oracle Cloud, Santiago» y «Meta de 99 %» salen de `legal-md/`; confirmar que siguen siendo ciertos.

@@ -134,7 +134,7 @@ b) **Sin causa:** El Proveedor puede terminar este Contrato notificando al Clien
 
 10.4. **Archivo:** Transcurrido el período de solo lectura (90 días corridos desde la terminación), la Instalación se archiva. El Proveedor eliminará los Datos del Cliente de los servidores activos. Se conservará una copia de archivo cifrada y aislada por hasta 365 días, exclusivamente para resolver disputas legales o cumplir obligaciones normativas. Transcurrido ese plazo, la copia se eliminará de forma irreversible.
 
-10.5. **Borrado anticipado:** El Cliente puede solicitar la eliminación anticipada de todos sus datos en cualquier momento, enviando un correo a kisora.contacto@zohomail.com. El Proveedor ejecutará el borrado dentro de los 30 días hábiles siguientes, salvo que exista una obligación legal de conservación.
+10.5. **Borrado anticipado:** El Cliente puede solicitar la eliminación anticipada de todos sus datos en cualquier momento, enviando un correo a soporte@kisora.cl. El Proveedor ejecutará el borrado dentro de los 30 días hábiles siguientes, salvo que exista una obligación legal de conservación.
 
 10.6. **Supervivencia:** Las cláusulas 5 (Restricciones), 6 (Propiedad intelectual), 7 (Datos del cliente), 11 (Garantía limitada), 12 (Limitación de responsabilidad), 13 (Indemnización), 15 (Confidencialidad) y 16 (Ley aplicable) sobreviven a la terminación de este Contrato.
 
@@ -210,7 +210,7 @@ El Cliente no podrá ceder, transferir ni delegar este Contrato ni ninguno de lo
 
 ## 20. Notificaciones
 
-Todas las notificaciones bajo este Contrato se realizarán por correo electrónico: al Proveedor, a kisora.contacto@zohomail.com; al Cliente, a la dirección de correo electrónico registrada por el Administrador de su Instalación. Las notificaciones se consideran recibidas al día hábil siguiente de su envío.
+Todas las notificaciones bajo este Contrato se realizarán por correo electrónico: al Proveedor, a soporte@kisora.cl; al Cliente, a la dirección de correo electrónico registrada por el Administrador de su Instalación. Las notificaciones se consideran recibidas al día hábil siguiente de su envío.
 
 ## 21. Renuncia
 
@@ -221,4 +221,4 @@ La falta de ejercicio o el ejercicio tardío por cualquiera de las partes de un 
 *Al contratar el servicio, crear una cuenta o usar el Software, el Cliente declara haber leído, comprendido y aceptado este Contrato en todos sus términos.*
 
 *Kisora — Control de obras para constructoras*
-*kisora.cl · kisora.contacto@zohomail.com*
+*kisora.cl · soporte@kisora.cl*

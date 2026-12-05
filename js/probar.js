@@ -9,8 +9,7 @@ function actualizarTipo() {
   datosEmpresa.hidden = !esEmpresa;
   datosEmpresa.disabled = !esEmpresa;
   nombres.required = apellidos.required = !esEmpresa;
-  document.getElementById("requisito-nombres").textContent = esEmpresa ? "(opcional)" : "(obligatorio)";
-  document.getElementById("requisito-apellidos").textContent = esEmpresa ? "(opcional)" : "(obligatorio)";
+  document.getElementById("ast-nombres").hidden = document.getElementById("ast-apellidos").hidden = esEmpresa;
 }
 actualizarTipo();
 var radios = f.querySelectorAll('input[name="tipo"]');
@@ -19,6 +18,33 @@ for (var i = 0; i < radios.length; i++) radios[i].addEventListener("change", fun
   estado.textContent = "";
   estado.className = "";
   f.querySelectorAll('[aria-invalid="true"]').forEach(function(campo) { campo.removeAttribute("aria-invalid"); });
+});
+
+// Documento de la empresa: el servicio lo lee y propone datos; no se guarda. Solo se rellenan campos vacíos.
+var doc = document.getElementById("doc"), docEstado = document.getElementById("doc-estado");
+doc.addEventListener("change", async function() {
+  var archivo = doc.files[0];
+  docEstado.className = "";
+  if (!archivo) { docEstado.textContent = ""; return; }
+  function fallo(m) { docEstado.className = "err"; docEstado.textContent = m + " Puedes completar los datos a mano."; doc.value = ""; }
+  var ext = archivo.name.split(".").pop().toLowerCase();
+  if (["pdf", "docx", "xlsx"].indexOf(ext) < 0) return fallo("Solo se aceptan archivos PDF, DOCX o XLSX.");
+  if (archivo.size > 2 * 1024 * 1024) return fallo("El archivo pesa más de 2 MB.");
+  docEstado.textContent = "Leyendo el documento…";
+  try {
+    var r = await fetch("https://alta.kisora.cl/api/alta/documento?tipo=" + ext, { method: "POST",
+      headers: { "Content-Type": "application/octet-stream" }, body: archivo });
+    var d = await r.json().catch(function() { return {}; });
+    if (!r.ok) return fallo(d.mensaje || "No pudimos leer el documento.");
+    var campos = d.campos || {}, n = 0;
+    ["empresa", "razon_social", "rut_empresa", "giro", "direccion_empresa"].forEach(function(k) {
+      var el = document.getElementById(k);
+      if (el && !el.value.trim() && campos[k]) { el.value = campos[k]; n++; }
+    });
+    docEstado.textContent = n ? "Listo. Completamos " + n + (n === 1 ? " campo" : " campos") + " con el documento. Revísalos y corrígelos si hace falta."
+      : "Leímos el documento, pero no había datos nuevos para completar. Puedes completarlos a mano.";
+  } catch (err) { fallo("No pudimos conectar."); }
+  doc.value = "";
 });
 
 // RUT: validación por dígito verificador (módulo 11)
@@ -52,7 +78,9 @@ f.addEventListener("submit", async (e) => {
     ? [[nombres, "Escribe tus nombres."], [apellidos, "Escribe tus apellidos."]]
     : [[f.empresa, "Escribe el nombre comercial de la empresa."],
        [f.razon_social, "Escribe la razón social de la empresa."],
-       [rutInput, "Escribe el RUT de la empresa."]];
+       [rutInput, "Escribe el RUT de la empresa."],
+       [f.giro, "Escribe el giro de la empresa."],
+       [f.direccion_empresa, "Escribe la dirección de la empresa."]];
   for (var j = 0; j < requeridos.length; j++) {
     if (!requeridos[j][0].value.trim()) {
       error(requeridos[j][0], requeridos[j][1]); return;
@@ -72,7 +100,7 @@ f.addEventListener("submit", async (e) => {
       body: JSON.stringify(datos) });
     var d = await r.json().catch(function() { return {}; });
     estado.textContent = r.ok ? "Listo. Te enviamos un enlace por correo; si no lo ves, revisa la carpeta de spam. Ábrelo para crear tu prueba." : d.mensaje || "No pudimos crear tu prueba. Intenta de nuevo o escríbenos.";
-    if (r.ok) { f.reset(); actualizarTipo(); } else estado.className = "err";
+    if (r.ok) { f.reset(); docEstado.textContent = ""; actualizarTipo(); } else estado.className = "err";
   } catch (err) { estado.className = "err"; estado.textContent = "No pudimos conectar. Intenta de nuevo en unos minutos."; }
   b.disabled = false;
 });
