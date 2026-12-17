@@ -39,7 +39,7 @@
 <header class="mast">
   <div class="c">
     <a class="marca" href="/" aria-label="Kisora, inicio"><img class="solo-osc" src="/img/logo-horizontal-reverso.svg" width="112" height="30" alt="Kisora"><img class="solo-cla" src="/img/logo-horizontal.svg" width="112" height="30" alt=""></a>
-    <nav aria-label="Principal"><a href="#video">Video</a><a href="#plataforma">Plataforma</a><a href="#movil">Teléfono</a><a href="#documentos">Documentos</a><a href="#carga">Cargar datos</a><a href="#tipos-de-obra">Tipos de obra</a><a href="#datos">Seguridad</a><a href="/guias/">Guías</a><a href="/por-que-kisora.html">¿Por qué Kisora?</a><a href="#faq">Preguntas</a></nav>
+    <nav aria-label="Principal"><a href="#tareas">Tutoriales</a><a href="#plataforma">Plataforma</a><a href="#movil">Teléfono</a><a href="#documentos">Documentos</a><a href="#carga">Cargar datos</a><a href="#tipos-de-obra">Tipos de obra</a><a href="#novedades">Novedades</a><a href="#datos">Seguridad</a><a href="/guias/">Guías</a><a href="/por-que-kisora.html">¿Por qué Kisora?</a><a href="#faq">Preguntas</a></nav>
     <a class="btn s" href="https://clientes.kisora.cl/">Ingresar</a>
     <a class="btn p s" href="/probar.html">Probar gratis</a>
   </div>
@@ -124,18 +124,183 @@
   </div>
 </section>
 
-<section id="video" class="k-sec">
+<section id="tareas" class="k-sec">
   <div class="c">
-    <span class="tag">Video</span>
-    <h2>Kisora en menos de dos minutos</h2>
-    <p class="k-p">Grabado en la plataforma real con el proyecto de ejemplo: ninguna persona, empresa ni obra
-    de las que salen en pantalla existe. Toca un capítulo para ir derecho a esa pantalla.</p>
-    <video id="vid" class="k-video" controls playsinline preload="none" poster="/video/poster.webp" width="1280" height="720">
-      <source src="/video/kisora.mp4" type="video/mp4">
-      <track kind="chapters" src="/video/capitulos.vtt" srclang="es" label="Capítulos" default>
-      <p>Tu navegador no puede reproducir el video. Está la <a href="/guias/">guía paso a paso con capturas</a>.</p>
-    </video>
-    <ol class="k-caps"><li><button type="button" class="k-cap" data-seg="0.0">Mi jornada <span>0:00</span></button></li><li><button type="button" class="k-cap" data-seg="10.6">Compras y bodega <span>0:10</span></button></li><li><button type="button" class="k-cap" data-seg="36.7">Proyectos <span>0:36</span></button></li><li><button type="button" class="k-cap" data-seg="58.0">Logística <span>0:58</span></button></li><li><button type="button" class="k-cap" data-seg="69.7">Pagos <span>1:09</span></button></li><li><button type="button" class="k-cap" data-seg="81.9">Personal <span>1:21</span></button></li><li><button type="button" class="k-cap" data-seg="93.4">Carta Gantt <span>1:33</span></button></li></ol>
+    <span class="tag">Tutoriales</span>
+    <h2>Aprende cada movimiento en segundos</h2>
+    <p class="k-p">Cada video muestra un solo paso, grabado en la plataforma real con datos de ejemplo.
+    Ve directo a lo que necesitas.</p>
+    <h3 class="k-tg">Compras y bodega</h3>
+    <div class="k-tarjetas">
+      <article class="k-tarea" id="t-fijar-aprobacion">
+        <video class="k-tv" controls playsinline preload="none" poster="/video/tareas/fijar-aprobacion.webp" width="1280" height="820">
+          <source src="/video/tareas/fijar-aprobacion.mp4" type="video/mp4">
+        </video>
+        <h4>Pedir aprobación a las órdenes grandes</h4>
+        <p>Fija un monto: desde ahí, cada orden de compra espera a que alguien con permiso la apruebe.</p>
+        <ol class="k-tp"><li>Entra a Ajustes › Empresa › Instalación y bodegas.</li><li>En «Aprobar órdenes desde» escribe el monto total en pesos.</li><li>Toca Guardar. Con el campo vacío, las órdenes no se aprueban nunca.</li></ol>
+        <span class="k-td">18 s</span>
+      </article>
+      <article class="k-tarea" id="t-crear-oc">
+        <video class="k-tv" controls playsinline preload="none" poster="/video/tareas/crear-oc.webp" width="1280" height="820">
+          <source src="/video/tareas/crear-oc.mp4" type="video/mp4">
+        </video>
+        <h4>Crear una orden de compra</h4>
+        <p>Proveedor, destino y líneas. Kisora calcula el IVA y los totales.</p>
+        <ol class="k-tp"><li>Entra a Compras y bodega › Órdenes de compra.</li><li>Toca Crear OC.</li><li>Busca y elige el proveedor.</li><li>Busca el material, pon cantidad y precio unitario.</li><li>Toca Guardar orden.</li></ol>
+        <span class="k-td">38 s</span>
+      </article>
+      <article class="k-tarea" id="t-aprobar-oc">
+        <video class="k-tv" controls playsinline preload="none" poster="/video/tareas/aprobar-oc.webp" width="1280" height="820">
+          <source src="/video/tareas/aprobar-oc.mp4" type="video/mp4">
+        </video>
+        <h4>Aprobar una orden de compra</h4>
+        <p>La orden «Por aprobar» no se envía ni se recibe hasta que alguien con permiso la aprueba.</p>
+        <ol class="k-tp"><li>Entra a Compras y bodega › Órdenes de compra.</li><li>Toca la orden que dice «Por aprobar».</li><li>Toca Aprobar orden.</li></ol>
+        <span class="k-td">22 s</span>
+      </article>
+      <article class="k-tarea" id="t-recibir-oc">
+        <video class="k-tv" controls playsinline preload="none" poster="/video/tareas/recibir-oc.webp" width="1280" height="820">
+          <source src="/video/tareas/recibir-oc.mp4" type="video/mp4">
+        </video>
+        <h4>Recibir el material de una orden</h4>
+        <p>Cuando llega el material, la recibes completa o parcial y la bodega se actualiza sola.</p>
+        <ol class="k-tp"><li>Entra a Compras y bodega › Órdenes de compra.</li><li>Toca la orden que llegó.</li><li>Toca Recibir material.</li></ol>
+        <span class="k-td">22 s</span>
+      </article>
+      <article class="k-tarea" id="t-imprimir-oc">
+        <video class="k-tv" controls playsinline preload="none" poster="/video/tareas/imprimir-oc.webp" width="1280" height="820">
+          <source src="/video/tareas/imprimir-oc.mp4" type="video/mp4">
+        </video>
+        <h4>Imprimir una orden de compra en PDF</h4>
+        <p>Abre la ficha completa de la orden y la imprime como PDF listo para enviar.</p>
+        <ol class="k-tp"><li>Entra a Compras y bodega › Órdenes de compra.</li><li>Toca la orden y abre su ficha completa.</li><li>Toca Imprimir orden: se abre el PDF.</li></ol>
+        <span class="k-td">20 s</span>
+      </article>
+      <article class="k-tarea" id="t-tour-compras">
+        <video class="k-tv" controls playsinline preload="none" poster="/video/tareas/tour-compras.webp" width="1280" height="820">
+          <source src="/video/tareas/tour-compras.mp4" type="video/mp4">
+        </video>
+        <h4>Paseo por Compras y bodega</h4>
+        <p>Recorre las pestañas de Compras: órdenes, proveedores, destinos y gráficos de gasto.</p>
+        <ol class="k-tp"><li>Órdenes de compra: lista, filtros y detalle rápido.</li><li>Por destinar: material pendiente de asignar.</li><li>Proveedores: tu directorio de proveedores.</li><li>Gráficos: gastos mensuales y entradas de bodega.</li></ol>
+        <span class="k-td">26 s</span>
+      </article>
+    </div>
+    <h3 class="k-tg">Bodega</h3>
+    <div class="k-tarjetas">
+      <article class="k-tarea" id="t-mov-bodega">
+        <video class="k-tv" controls playsinline preload="none" poster="/video/tareas/mov-bodega.webp" width="1280" height="820">
+          <source src="/video/tareas/mov-bodega.mp4" type="video/mp4">
+        </video>
+        <h4>Anotar un movimiento de bodega</h4>
+        <p>Registra una salida, entrada o conteo. La bodega se actualiza al instante.</p>
+        <ol class="k-tp"><li>Entra a Compras y bodega › Bodega › Existencias.</li><li>Toca el material que moviste.</li><li>Elige el tipo de movimiento (sacó, volvió, llegó, conteo).</li><li>Escribe la cantidad y toca Guardar.</li></ol>
+        <span class="k-td">28 s</span>
+      </article>
+      <article class="k-tarea" id="t-deshacer-mov">
+        <video class="k-tv" controls playsinline preload="none" poster="/video/tareas/deshacer-mov.webp" width="1280" height="820">
+          <source src="/video/tareas/deshacer-mov.mp4" type="video/mp4">
+        </video>
+        <h4>Deshacer un movimiento reciente</h4>
+        <p>Si anotaste un movimiento por error, lo deshaces y la bodega vuelve al estado anterior.</p>
+        <ol class="k-tp"><li>Entra a Compras y bodega › Bodega › Existencias.</li><li>Abre «Deshacer un movimiento reciente».</li><li>Toca Deshacer en el movimiento que quieres revertir.</li></ol>
+        <span class="k-td">16 s</span>
+      </article>
+      <article class="k-tarea" id="t-tour-bodega">
+        <video class="k-tv" controls playsinline preload="none" poster="/video/tareas/tour-bodega.webp" width="1280" height="820">
+          <source src="/video/tareas/tour-bodega.mp4" type="video/mp4">
+        </video>
+        <h4>Paseo por la Bodega</h4>
+        <p>Existencias, entradas y salidas, material en obra, herramientas y el catálogo.</p>
+        <ol class="k-tp"><li>Existencias: qué hay en bodega, alertas de mínimo.</li><li>Entradas y salidas: historial de movimientos.</li><li>En obra: material asignado a cada unidad.</li><li>Herramientas prestadas: quién tiene qué.</li><li>Catálogo: todos los materiales del sistema.</li></ol>
+        <span class="k-td">26 s</span>
+      </article>
+    </div>
+    <h3 class="k-tg">Logística</h3>
+    <div class="k-tarjetas">
+      <article class="k-tarea" id="t-tour-logistica">
+        <video class="k-tv" controls playsinline preload="none" poster="/video/tareas/tour-logistica.webp" width="1280" height="820">
+          <source src="/video/tareas/tour-logistica.mp4" type="video/mp4">
+        </video>
+        <h4>Paseo por Logística</h4>
+        <p>Resumen del día, viajes programados, retiros del proveedor, vehículos y gráficos.</p>
+        <ol class="k-tp"><li>Hoy: vehículos disponibles, viajes y paradas del día.</li><li>Viajes: todos los viajes, con filtros de fecha y chofer.</li><li>Por retirar del proveedor: material listo para buscar.</li><li>Vehículos: flota, inspecciones y estado.</li><li>Gráficos: paradas por tipo y viajes por semana.</li></ol>
+        <span class="k-td">27 s</span>
+      </article>
+    </div>
+    <h3 class="k-tg">Pagos</h3>
+    <div class="k-tarjetas">
+      <article class="k-tarea" id="t-tour-pagos">
+        <video class="k-tv" controls playsinline preload="none" poster="/video/tareas/tour-pagos.webp" width="1280" height="820">
+          <source src="/video/tareas/tour-pagos.mp4" type="video/mp4">
+        </video>
+        <h4>Paseo por Pagos</h4>
+        <p>Facturas por pagar, pagadas, gráficos de deuda y pagos realizados.</p>
+        <ol class="k-tp"><li>Por pagar: facturas pendientes, vencimientos y montos.</li><li>Pagadas: historial de pagos realizados.</li><li>Gráficos: deuda por antigüedad y pagos por mes.</li></ol>
+        <span class="k-td">16 s</span>
+      </article>
+    </div>
+    <h3 class="k-tg">Proyectos y obras</h3>
+    <div class="k-tarjetas">
+      <article class="k-tarea" id="t-tour-proyectos">
+        <video class="k-tv" controls playsinline preload="none" poster="/video/tareas/tour-proyectos.webp" width="1280" height="820">
+          <source src="/video/tareas/tour-proyectos.mp4" type="video/mp4">
+        </video>
+        <h4>Paseo por Proyectos</h4>
+        <p>Obras en ejecución, Carta Gantt, mapa y ficha de proyecto.</p>
+        <ol class="k-tp"><li>Obras: lista de proyectos y unidades, filtros por estado.</li><li>Carta Gantt: planificación con línea base y ruta crítica.</li><li>Mapa: ubicación de cada obra.</li></ol>
+        <span class="k-td">15 s</span>
+      </article>
+    </div>
+    <h3 class="k-tg">Personal</h3>
+    <div class="k-tarjetas">
+      <article class="k-tarea" id="t-tour-personal">
+        <video class="k-tv" controls playsinline preload="none" poster="/video/tareas/tour-personal.webp" width="1280" height="820">
+          <source src="/video/tareas/tour-personal.mp4" type="video/mp4">
+        </video>
+        <h4>Paseo por Personal</h4>
+        <p>Nómina de trabajadores, cuadrillas y asignaciones a obra.</p>
+        <ol class="k-tp"><li>Trabajadores: nómina activa, roles y búsqueda.</li><li>Cuadrillas: equipos armados para cada obra.</li><li>Asignaciones: quién trabaja en qué unidad.</li></ol>
+        <span class="k-td">14 s</span>
+      </article>
+    </div>
+    <h3 class="k-tg">Mi jornada</h3>
+    <div class="k-tarjetas">
+      <article class="k-tarea" id="t-tour-jornada">
+        <video class="k-tv" controls playsinline preload="none" poster="/video/tareas/tour-jornada.webp" width="1280" height="820">
+          <source src="/video/tareas/tour-jornada.mp4" type="video/mp4">
+        </video>
+        <h4>Paseo por Mi jornada</h4>
+        <p>Tu resumen diario: lo pendiente, agenda, actividad reciente y reportes.</p>
+        <ol class="k-tp"><li>Para empezar: lo que necesita tu atención hoy.</li><li>Lo tuyo: tus tareas y pendientes asignados.</li><li>Agenda: calendario de entregas y plazos.</li><li>Actividad: lo que pasó en la empresa.</li><li>Reportes: resúmenes semanales y mensuales.</li></ol>
+        <span class="k-td">21 s</span>
+      </article>
+    </div>
+    <h3 class="k-tg">Ajustes</h3>
+    <div class="k-tarjetas">
+      <article class="k-tarea" id="t-tour-ajustes">
+        <video class="k-tv" controls playsinline preload="none" poster="/video/tareas/tour-ajustes.webp" width="1280" height="820">
+          <source src="/video/tareas/tour-ajustes.mp4" type="video/mp4">
+        </video>
+        <h4>Paseo por Ajustes</h4>
+        <p>Datos de la empresa, instalación, módulos, usuarios, respaldo y cuenta.</p>
+        <ol class="k-tp"><li>Datos de la empresa: nombre, logo y datos legales.</li><li>Instalación y bodegas: bodegas y reglas de aprobación.</li><li>Módulos: tipos de obra activos.</li><li>Usuarios y permisos: quién puede qué.</li><li>Mi respaldo: copias de seguridad.</li><li>Datos: plantillas de carga masiva.</li></ol>
+        <span class="k-td">25 s</span>
+      </article>
+    </div>
+    <h3 class="k-tg">Flujo completo</h3>
+    <div class="k-tarjetas">
+      <article class="k-tarea" id="t-flujo-completo">
+        <video class="k-tv" controls playsinline preload="none" poster="/video/tareas/flujo-completo.webp" width="1280" height="820">
+          <source src="/video/tareas/flujo-completo.mp4" type="video/mp4">
+        </video>
+        <h4>Flujo completo: de la orden al cierre de obra</h4>
+        <p>Todo el recorrido: crear la orden, aprobarla, recibir material, revisar bodega, ver gráficos, imprimir el PDF, revisar la obra y los documentos asociados.</p>
+        <ol class="k-tp"><li>Fija la aprobación en Ajustes.</li><li>Crea una orden de compra nueva.</li><li>Aprueba la orden.</li><li>Recibe el material.</li><li>Revisa la bodega: existencias actualizadas.</li><li>Revisa los gráficos de compras.</li><li>Abre la ficha de la orden e imprímela.</li><li>Revisa la obra en Proyectos.</li><li>Revisa la Carta Gantt.</li><li>Revisa los gráficos de pagos.</li><li>Revisa los viajes en Logística.</li><li>Cambia el estado del proyecto a terminado.</li></ol>
+        <span class="k-td">2 min 34 s</span>
+      </article>
+    </div>
     <p class="k-p"><a class="btn" href="/guias/">Guía paso a paso, con capturas</a></p>
   </div>
 </section>
@@ -246,6 +411,25 @@
       <div class="k-m"><h3>Exporta</h3><p>La orden de compra en Excel y lista para imprimir en A4. La Carta Gantt en XML de MS Project y en Excel. Un respaldo con tu base de datos y tus planos.</p></div>
       <div class="k-m"><h3>No se conecta hoy</h3><p>Con el SII, con Previred ni con sistemas de contabilidad. Las facturas se registran y se pagan en Kisora, pero todavía no se exportan a contabilidad.</p></div>
     </div>
+  </div>
+</section>
+
+<section id="novedades" class="k-sec">
+  <div class="c">
+    <span class="tag">Novedades</span>
+    <h2>Lo que cambió en cada actualización</h2>
+    <p class="mu">Kisora se actualiza seguido. Esto es lo que notas al usarlo, de lo más nuevo a lo más antiguo.</p>
+<!-- novedades:ini -->
+<ol class="k-nov">
+<li><time datetime="2026-12-17">17-12-2026</time><span class="nov-b">Actualización 0970</span><p>Los gráficos de Inicio, Pagos, Logística y Materiales vuelven a verse.</p></li>
+<li><time datetime="2026-12-17">17-12-2026</time><span class="nov-b">Actualización 0969</span><p>La agenda abre en «Día» para quien no planifica obras, compras ni proyectos.</p></li>
+<li><time datetime="2026-12-17">17-12-2026</time><span class="nov-b">Actualización 0968</span><p>Inicio te saluda por tu nombre y te dice cuántas cosas tienes por resolver.</p></li>
+<li><time datetime="2026-12-17">17-12-2026</time><span class="nov-b">Actualización 0966</span><p>Si eres chofer, Inicio muestra tus paradas de hoy en vez de la agenda.</p></li>
+<li><time datetime="2026-12-17">17-12-2026</time><span class="nov-b">Actualización 0965</span><p>En Inicio, «Lo tuyo» ahora separa lo atrasado de lo que está por hacer.</p></li>
+<li><time datetime="2026-12-13">13-12-2026</time><span class="nov-b">Actualización 0957</span><p>Si una página no existe o falla, ahora se ve una pantalla de Kisora con salida al inicio.</p></li>
+<li><time datetime="2026-12-06">06-12-2026</time><span class="nov-b">Actualización 0953</span><p>Cuando Kisora actualiza sus condiciones de uso, el aviso ahora muestra tu progreso de lectura y se ve más claro.</p></li>
+</ol>
+<!-- novedades:fin -->
   </div>
 </section>
 

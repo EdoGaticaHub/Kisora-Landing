@@ -48,6 +48,18 @@
 .k-vlink button{min-height:44px;padding:0 14px;border:1px solid var(--ln);border-radius:999px;background:none;color:var(--ac);font:600 .9rem var(--f);cursor:pointer}
 .k-vlink button:hover{border-color:var(--ac)}
 
+/* tareas (tutoriales) */
+.k-tg{margin-top:48px;margin-bottom:16px;font-size:1.3rem;text-transform:capitalize}
+.k-tg:first-of-type{margin-top:40px}
+.k-tarjetas{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:24px}
+.k-tarea{background:var(--sf);border:1px solid var(--ln);border-radius:var(--r);overflow:hidden;transition:transform .2s,border-color .2s}
+.k-tarea:hover{transform:translateY(-2px);border-color:var(--ac)}
+.k-tarea h4{margin:16px 20px 4px;font-size:1.05rem}
+.k-tarea>p{margin:0 20px 8px;color:var(--mu2);font-size:.92rem}
+.k-tv{display:block;width:100%;height:auto;background:var(--hz2);border-bottom:1px solid var(--ln)}
+.k-tp{margin:0 20px 16px;padding-left:18px;color:var(--mu2);font-size:.85rem;display:grid;gap:2px}
+.k-td{display:inline-block;margin:0 20px 16px;padding:3px 10px;border-radius:6px;background:var(--sf2);font:600 .78rem/1.4 var(--m);color:var(--mu)}
+
 /* pestañas */
 .k-tabs{display:flex;gap:4px;overflow-x:auto;border-bottom:1px solid var(--ln);margin-bottom:32px;scrollbar-width:none}
 .k-tabs button{flex:none;min-height:48px;padding:0 18px;background:none;border:0;border-bottom:3px solid transparent;color:var(--mu);font:600 .95rem var(--f);cursor:pointer;transition:color .15s,border-color .15s}
@@ -146,12 +158,14 @@ html:not(.js) .k-panel+.k-panel{border-top:1px solid var(--ln);margin-top:24px;p
  .k-flujo{grid-template-columns:1fr;gap:20px}.k-flujo::before,.k-flujo::after{display:none}
  .k-flujo a{display:grid;grid-template-columns:48px 1fr;column-gap:16px}.k-nd{grid-row:span 2;margin:0}
  .k-mod,.k-fns,.k-docs{grid-template-columns:1fr 1fr}.k-tira{grid-template-columns:1fr;height:auto}.k-tira .foto{height:200px}
+ .k-tarjetas{grid-template-columns:1fr 1fr}
  .k-device:nth-child(2){margin-top:0}
  .k-lis-row{grid-template-columns:1fr 1fr}
  .k-hg>.k-app{order:2}
 }
 @media(max-width:36rem){
  .k-mod,.k-fns,.k-docs{grid-template-columns:1fr}.k-devices{grid-template-columns:1fr 1fr}.k-device:nth-child(3){display:none}.k-lis-row{grid-template-columns:1fr}
+ .k-tarjetas{grid-template-columns:1fr}
  .k-hg .acc .btn,.cta .acc .btn,.k-precio .acc .btn,.k-plan .btn{width:100%;justify-content:center}
  .k-reg li{grid-template-columns:90px 1fr}
 }

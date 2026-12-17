@@ -1,0 +1,200 @@
+{
+  "fijar-aprobacion": {
+    "titulo": "Pedir aprobación a las órdenes grandes",
+    "grupo": "Compras y bodega",
+    "resumen": "Fija un monto: desde ahí, cada orden de compra espera a que alguien con permiso la apruebe.",
+    "pasos": [
+      "Entra a Ajustes › Empresa › Instalación y bodegas.",
+      "En «Aprobar órdenes desde» escribe el monto total en pesos.",
+      "Toca Guardar. Con el campo vacío, las órdenes no se aprueban nunca."
+    ],
+    "duracion": 18
+  },
+  "crear-oc": {
+    "titulo": "Crear una orden de compra",
+    "grupo": "Compras y bodega",
+    "resumen": "Proveedor, destino y líneas. Kisora calcula el IVA y los totales.",
+    "pasos": [
+      "Entra a Compras y bodega › Órdenes de compra.",
+      "Toca Crear OC.",
+      "Busca y elige el proveedor.",
+      "Busca el material, pon cantidad y precio unitario.",
+      "Toca Guardar orden."
+    ],
+    "duracion": 38
+  },
+  "aprobar-oc": {
+    "titulo": "Aprobar una orden de compra",
+    "grupo": "Compras y bodega",
+    "resumen": "La orden «Por aprobar» no se envía ni se recibe hasta que alguien con permiso la aprueba.",
+    "pasos": [
+      "Entra a Compras y bodega › Órdenes de compra.",
+      "Toca la orden que dice «Por aprobar».",
+      "Toca Aprobar orden."
+    ],
+    "duracion": 22
+  },
+  "recibir-oc": {
+    "titulo": "Recibir el material de una orden",
+    "grupo": "Compras y bodega",
+    "resumen": "Cuando llega el material, la recibes completa o parcial y la bodega se actualiza sola.",
+    "pasos": [
+      "Entra a Compras y bodega › Órdenes de compra.",
+      "Toca la orden que llegó.",
+      "Toca Recibir material."
+    ],
+    "duracion": 22
+  },
+  "imprimir-oc": {
+    "titulo": "Imprimir una orden de compra en PDF",
+    "grupo": "Compras y bodega",
+    "resumen": "Abre la ficha completa de la orden y la imprime como PDF listo para enviar.",
+    "pasos": [
+      "Entra a Compras y bodega › Órdenes de compra.",
+      "Toca la orden y abre su ficha completa.",
+      "Toca Imprimir orden: se abre el PDF."
+    ],
+    "duracion": 20
+  },
+  "mov-bodega": {
+    "titulo": "Anotar un movimiento de bodega",
+    "grupo": "Bodega",
+    "resumen": "Registra una salida, entrada o conteo. La bodega se actualiza al instante.",
+    "pasos": [
+      "Entra a Compras y bodega › Bodega › Existencias.",
+      "Toca el material que moviste.",
+      "Elige el tipo de movimiento (sacó, volvió, llegó, conteo).",
+      "Escribe la cantidad y toca Guardar."
+    ],
+    "duracion": 28
+  },
+  "deshacer-mov": {
+    "titulo": "Deshacer un movimiento reciente",
+    "grupo": "Bodega",
+    "resumen": "Si anotaste un movimiento por error, lo deshaces y la bodega vuelve al estado anterior.",
+    "pasos": [
+      "Entra a Compras y bodega › Bodega › Existencias.",
+      "Abre «Deshacer un movimiento reciente».",
+      "Toca Deshacer en el movimiento que quieres revertir."
+    ],
+    "duracion": 16
+  },
+  "tour-compras": {
+    "titulo": "Paseo por Compras y bodega",
+    "grupo": "Compras y bodega",
+    "resumen": "Recorre las pestañas de Compras: órdenes, proveedores, destinos y gráficos de gasto.",
+    "pasos": [
+      "Órdenes de compra: lista, filtros y detalle rápido.",
+      "Por destinar: material pendiente de asignar.",
+      "Proveedores: tu directorio de proveedores.",
+      "Gráficos: gastos mensuales y entradas de bodega."
+    ],
+    "duracion": 26
+  },
+  "tour-bodega": {
+    "titulo": "Paseo por la Bodega",
+    "grupo": "Bodega",
+    "resumen": "Existencias, entradas y salidas, material en obra, herramientas y el catálogo.",
+    "pasos": [
+      "Existencias: qué hay en bodega, alertas de mínimo.",
+      "Entradas y salidas: historial de movimientos.",
+      "En obra: material asignado a cada unidad.",
+      "Herramientas prestadas: quién tiene qué.",
+      "Catálogo: todos los materiales del sistema."
+    ],
+    "duracion": 26
+  },
+  "tour-logistica": {
+    "titulo": "Paseo por Logística",
+    "grupo": "Logística",
+    "resumen": "Resumen del día, viajes programados, retiros del proveedor, vehículos y gráficos.",
+    "pasos": [
+      "Hoy: vehículos disponibles, viajes y paradas del día.",
+      "Viajes: todos los viajes, con filtros de fecha y chofer.",
+      "Por retirar del proveedor: material listo para buscar.",
+      "Vehículos: flota, inspecciones y estado.",
+      "Gráficos: paradas por tipo y viajes por semana."
+    ],
+    "duracion": 27
+  },
+  "tour-pagos": {
+    "titulo": "Paseo por Pagos",
+    "grupo": "Pagos",
+    "resumen": "Facturas por pagar, pagadas, gráficos de deuda y pagos realizados.",
+    "pasos": [
+      "Por pagar: facturas pendientes, vencimientos y montos.",
+      "Pagadas: historial de pagos realizados.",
+      "Gráficos: deuda por antigüedad y pagos por mes."
+    ],
+    "duracion": 16
+  },
+  "tour-proyectos": {
+    "titulo": "Paseo por Proyectos",
+    "grupo": "Proyectos y obras",
+    "resumen": "Obras en ejecución, Carta Gantt, mapa y ficha de proyecto.",
+    "pasos": [
+      "Obras: lista de proyectos y unidades, filtros por estado.",
+      "Carta Gantt: planificación con línea base y ruta crítica.",
+      "Mapa: ubicación de cada obra."
+    ],
+    "duracion": 15
+  },
+  "tour-personal": {
+    "titulo": "Paseo por Personal",
+    "grupo": "Personal",
+    "resumen": "Nómina de trabajadores, cuadrillas y asignaciones a obra.",
+    "pasos": [
+      "Trabajadores: nómina activa, roles y búsqueda.",
+      "Cuadrillas: equipos armados para cada obra.",
+      "Asignaciones: quién trabaja en qué unidad."
+    ],
+    "duracion": 14
+  },
+  "tour-jornada": {
+    "titulo": "Paseo por Mi jornada",
+    "grupo": "Mi jornada",
+    "resumen": "Tu resumen diario: lo pendiente, agenda, actividad reciente y reportes.",
+    "pasos": [
+      "Para empezar: lo que necesita tu atención hoy.",
+      "Lo tuyo: tus tareas y pendientes asignados.",
+      "Agenda: calendario de entregas y plazos.",
+      "Actividad: lo que pasó en la empresa.",
+      "Reportes: resúmenes semanales y mensuales."
+    ],
+    "duracion": 21
+  },
+  "tour-ajustes": {
+    "titulo": "Paseo por Ajustes",
+    "grupo": "Ajustes",
+    "resumen": "Datos de la empresa, instalación, módulos, usuarios, respaldo y cuenta.",
+    "pasos": [
+      "Datos de la empresa: nombre, logo y datos legales.",
+      "Instalación y bodegas: bodegas y reglas de aprobación.",
+      "Módulos: tipos de obra activos.",
+      "Usuarios y permisos: quién puede qué.",
+      "Mi respaldo: copias de seguridad.",
+      "Datos: plantillas de carga masiva."
+    ],
+    "duracion": 25
+  },
+  "flujo-completo": {
+    "titulo": "Flujo completo: de la orden al cierre de obra",
+    "grupo": "Flujo completo",
+    "resumen": "Todo el recorrido: crear la orden, aprobarla, recibir material, revisar bodega, ver gráficos, imprimir el PDF, revisar la obra y los documentos asociados.",
+    "pasos": [
+      "Fija la aprobación en Ajustes.",
+      "Crea una orden de compra nueva.",
+      "Aprueba la orden.",
+      "Recibe el material.",
+      "Revisa la bodega: existencias actualizadas.",
+      "Revisa los gráficos de compras.",
+      "Abre la ficha de la orden e imprímela.",
+      "Revisa la obra en Proyectos.",
+      "Revisa la Carta Gantt.",
+      "Revisa los gráficos de pagos.",
+      "Revisa los viajes en Logística.",
+      "Cambia el estado del proyecto a terminado."
+    ],
+    "duracion": 154
+  }
+}
