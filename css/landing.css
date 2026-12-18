@@ -121,7 +121,9 @@ details p{color:var(--mu2);padding-bottom:16px;max-width:65ch}
 #doc-estado{min-height:1.4em;margin:0;color:var(--ok);font-size:.9rem}#doc-estado.err{color:var(--wn)}
 #fs-tipo,#datos-empresa{min-width:0}
 
-/* tema: dark por defecto; cada captura/maqueta se muestra en el tema contrario */
+/* Tema: el de fabrica es claro (data-def="claro" en cada .html). Las FOTOS siguen al tema
+   (solo-cla = foto clara); las CAPTURAS y maquetas de la plataforma van al reves, a proposito:
+   en tema claro se ve la captura oscura. Las dos imagenes del par llevan el mismo alt. */
 :root:not([data-tema=claro]) .solo-cla,:root[data-tema=claro] .solo-osc{display:none!important}
 .tema{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;border-radius:12px;border:1px solid var(--ln);background:var(--sf);color:var(--ink);cursor:pointer}
 .tema:hover{background:var(--sf2)}
