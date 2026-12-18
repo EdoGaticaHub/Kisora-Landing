@@ -28,6 +28,10 @@ hay que levantar Kisora sobre una base desechable y pasarle el token de sesión.
 Si cambian los tiempos, `video/capitulos.json` trae los nuevos: los mismos
 segundos van en los `data-seg` de `index.html`.
 
+## Novedades
+
+La sección «Novedades» de `index.html` (entre las marcas `NOVEDADES`) se genera desde `novedades.json` del producto: `python3 utilidades_novedades.py [ruta/a/novedades.json]` (por defecto `../Kisora-VSC/novedades.json`). Muestra las 4 últimas y el resto en «Ver anteriores». No edites ese bloque a mano.
+
 ## Legal
 
 `legal/` (términos, privacidad, licencia) ya no es borrador: son los textos publicados, generados desde `legal-md/` con `utilidades_legal.py`. Falta la revisión de un abogado. Las tres páginas llevan `noindex`.
