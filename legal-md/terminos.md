@@ -9,9 +9,9 @@
 Estos Términos de Servicio (en adelante, los "Términos") regulan la relación entre:
 
 - **Proveedor:** Eduardo Gatica Guzmán, RUT 19.105.683-3, con domicilio en Pasaje 12 Poniente A N° 0310, Talca, Región del Maule, Chile.
-- **Cliente:** La persona jurídica o natural con giro comercial que crea una cuenta en Kisora.
+- **Cliente:** La persona jurídica, o la persona natural que ejerce una actividad económica propia —profesional, contratista o trabajador independiente—, que crea una cuenta en Kisora. Kisora no se ofrece para uso personal ajeno a una actividad económica.
 
-Al crear una cuenta, marcar la casilla de aceptación o usar el Software, el Cliente acepta estos Términos, el Contrato de Licencia de Uso y la Política de Privacidad en nombre de su organización. Esta aceptación tiene validez conforme a la Ley 19.799 sobre Documentos Electrónicos y Firma Electrónica. Kisora registra la identidad del aceptante, la fecha, hora y dirección IP de la aceptación.
+Al enviar el formulario de prueba, al abrir el enlace de confirmación que Kisora envía a ese correo o al usar el Software, el Cliente acepta estos Términos, el Contrato de Licencia de Uso y la Política de Privacidad en nombre de su organización. Esta aceptación tiene validez conforme a la Ley 19.799 sobre Documentos Electrónicos y Firma Electrónica. Kisora registra el correo electrónico con que se solicitó la prueba y la fecha y hora de la solicitud y de su confirmación.
 
 ## 2. Descripción del servicio
 

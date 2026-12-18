@@ -14,7 +14,7 @@
 </head>
 <body>
 <a class="saltar" href="#contenido">Saltar al contenido</a>
-<header class="mast"><div class="c"><a class="marca" href="/"><img class="solo-osc" src="/img/logo-horizontal-reverso.svg" width="112" height="30" alt="Kisora"><img class="solo-cla" src="/img/logo-horizontal.svg" width="112" height="30" alt=""></a><a class="btn s" href="/">Volver al inicio</a></div></header>
+<header class="mast"><div class="c"><a class="marca" href="/" aria-label="Kisora, inicio"><img class="solo-osc" src="/img/logo-horizontal-reverso.svg" width="112" height="30" alt="Kisora"><img class="solo-cla" src="/img/logo-horizontal.svg" width="112" height="30" alt=""></a><a class="btn s" href="/">Volver al inicio</a></div></header>
 <div class="aviso-beta" role="note"><span class="aviso-tag">Beta</span><span>Las funciones y el diseño pueden cambiar.</span></div>
 <main id="contenido"><section class="legal"><div class="c">
 <nav class="crumb" aria-label="Ruta"><a href="/">Inicio</a> &gt; <span>Legal</span> &gt; <span aria-current="page">Política de privacidad</span></nav>
@@ -56,7 +56,16 @@ Correo de contacto: soporte@kisora.cl</p>
 <p>Datos del formulario de contacto: nombre, correo electrónico, empresa, mensaje.</p>
 </li>
 <li>
-<p>Datos de la solicitud de prueba (probar.html): correo electrónico y tipo de cuenta; nombres y apellidos (obligatorios para independientes); y, para empresas, nombre comercial, razón social y RUT (obligatorios), giro y dirección (opcionales).</p>
+<p>Datos de la solicitud de prueba (probar.html): correo electrónico y tipo de cuenta; nombres y apellidos, obligatorios para independientes; y, para empresas, nombre comercial, razón social, RUT, giro y dirección, todos obligatorios. La razón social, el RUT, el giro y la dirección se usan para encabezar las órdenes de compra que la empresa emite desde Kisora, y se pueden corregir después en Ajustes.</p>
+</li>
+<li>
+<p>Documento de la empresa (opcional) en la solicitud de prueba: el archivo que se adjunta se envía a Kisora, se lee en el momento para proponer los datos del formulario y no se guarda en disco ni se conserva después de la lectura. Solo se conservan los datos que la persona envíe en el formulario.</p>
+</li>
+<li>
+<p>Solicitud de prueba no confirmada: hasta que se abre el enlace de confirmación, Kisora guarda el correo, los datos del formulario y la fecha y hora de la solicitud. Si el enlace no se usa, la solicitud caduca y esos datos se eliminan.</p>
+</li>
+<li>
+<p>La dirección IP de quien envía el formulario se usa solo para limitar los intentos seguidos desde una misma conexión. No se guarda en disco ni queda asociada a la solicitud.</p>
 </li>
 <li>
 <p>Para aplicar el descuento por participar en la beta, Kisora guarda un hash del correo de la prueba (no el correo).</p>

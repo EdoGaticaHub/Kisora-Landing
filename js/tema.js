@@ -1,6 +1,10 @@
 (function () {
   var d = document.documentElement, K = "kisora-tema";
-  function sistema() { return d.dataset.def || (matchMedia("(prefers-color-scheme: light)").matches ? "claro" : "oscuro"); }
+  function sistema() {
+    var m = matchMedia("(prefers-color-scheme: dark)");
+    // data-def es el respaldo para el navegador que no sabe responder, no la preferencia.
+    return m.media === "not all" ? (d.dataset.def || "claro") : (m.matches ? "oscuro" : "claro");
+  }
   function leer() { try { var t = localStorage.getItem(K); return t === "claro" || t === "oscuro" ? t : sistema(); } catch (e) { return sistema(); } }
   function poner(t) {
     d.setAttribute("data-tema", t);
