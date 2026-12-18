@@ -33,13 +33,16 @@
 <span class="tag">Prueba de 90 días</span>
 <h1>Prueba Kisora con tus obras</h1>
 <p class="lead">Uso completo, sin tarjeta. Regístrate como independiente o como empresa.</p>
+<p class="resguardo">Te pedimos solo lo que Kisora necesita para dejar tu prueba andando. Abajo dice para qué sirve cada dato. No vendemos ni cedemos tus datos a nadie, no te mandamos publicidad y no usamos cookies de seguimiento ni analítica. No pedimos tarjeta.</p>
 <form id="alta" class="form" novalidate>
   <label for="correo">Correo <span class="ast" aria-hidden="true">*</span></label>
-  <input id="correo" name="correo" type="email" required autocomplete="email" aria-describedby="estado" placeholder="nombre@correo.cl">
+  <input id="correo" name="correo" type="email" required autocomplete="email" aria-describedby="estado p-correo" placeholder="nombre@correo.cl">
+  <p class="pista" id="p-correo">Para mandarte el enlace que crea tu prueba. Después es tu entrada a Kisora y por ahí recuperas la clave. No lo publicamos ni lo pasamos a terceros.</p>
   <label for="nombres">Nombres <span class="ast" id="ast-nombres" aria-hidden="true" hidden>*</span></label>
-  <input id="nombres" name="nombres" type="text" autocomplete="given-name" aria-describedby="estado">
+  <input id="nombres" name="nombres" type="text" autocomplete="given-name" aria-describedby="estado p-nombre">
   <label for="apellidos">Apellidos <span class="ast" id="ast-apellidos" aria-hidden="true" hidden>*</span></label>
-  <input id="apellidos" name="apellidos" type="text" autocomplete="family-name" aria-describedby="estado">
+  <input id="apellidos" name="apellidos" type="text" autocomplete="family-name" aria-describedby="estado p-nombre">
+  <p class="pista" id="p-nombre">Crean tu usuario de Administración. Dentro de Kisora, tu nombre queda junto a lo que apruebas, recibes o pagas, para que tu equipo sepa quién hizo cada movimiento.</p>
   <fieldset id="fs-tipo">
     <legend>Tipo de cuenta</legend>
     <label><input type="radio" name="tipo" value="individual" checked> Independiente / por mi cuenta</label>
@@ -49,24 +52,30 @@
     <legend>Datos de la empresa</legend>
     <label for="doc">Cargar un documento de la empresa (opcional)</label>
     <input id="doc" type="file" accept=".pdf,.docx,.xlsx" aria-describedby="doc-estado">
-    <p class="nota" id="doc-aviso">PDF, DOCX o XLSX de hasta 2 MB. Leemos el documento para proponerte los datos y no lo guardamos. Revisa los datos propuestos antes de enviar.</p>
+    <p class="nota" id="doc-aviso">Es opcional y te ahorra tipeo: al elegirlo se manda a Kisora, se lee en el momento para proponerte los datos y no queda guardado en ningún archivo. Solo rellena los campos que estén vacíos, y nada se envía hasta que revises lo propuesto y aprietes «Crear mi prueba». PDF, DOCX o XLSX de hasta 2 MB. Si prefieres no subir nada, escribe los datos a mano.</p>
     <p id="doc-estado" role="status" aria-live="polite"></p>
     <label for="empresa">Nombre comercial <span class="ast" aria-hidden="true">*</span></label>
-    <input id="empresa" name="empresa" type="text" required autocomplete="organization" aria-describedby="estado">
+    <input id="empresa" name="empresa" type="text" required autocomplete="organization" aria-describedby="estado p-empresa">
+    <p class="pista" id="p-empresa">El nombre con que te conocen. Nombra tu instalación: cada empresa queda en su propia base, separada de la de los demás clientes.</p>
     <label for="razon_social">Razón social <span class="ast" aria-hidden="true">*</span></label>
-    <input id="razon_social" name="razon_social" type="text" required aria-describedby="estado">
+    <input id="razon_social" name="razon_social" type="text" required aria-describedby="estado p-razon" placeholder="Constructora Ejemplo SpA">
+    <p class="pista" id="p-razon">Va impresa en el encabezado de tus órdenes de compra, para que el proveedor te facture a nombre correcto. Termina en SpA, Ltda., S.A. o E.I.R.L.</p>
     <label for="rut_empresa">RUT empresa <span class="ast" aria-hidden="true">*</span></label>
-    <input id="rut_empresa" name="rut_empresa" type="text" required placeholder="12.345.678-5" autocomplete="off" aria-describedby="estado">
+    <input id="rut_empresa" name="rut_empresa" type="text" required placeholder="12.345.678-5" autocomplete="off" aria-describedby="estado p-rut">
+    <p class="pista" id="p-rut">También va impreso en la orden de compra: el proveedor lo necesita para facturar. Solo revisamos que el dígito verificador calce. Hoy no lo consultamos en el SII ni en ningún otro registro.</p>
     <label for="giro">Giro <span class="ast" aria-hidden="true">*</span></label>
-    <input id="giro" name="giro" type="text" required aria-describedby="estado">
+    <input id="giro" name="giro" type="text" required aria-describedby="estado p-giro">
+    <p class="pista" id="p-giro">Lo mismo: va impreso en la orden de compra, como lo pide la factura.</p>
     <label for="direccion_empresa">Dirección <span class="ast" aria-hidden="true">*</span></label>
-    <input id="direccion_empresa" name="direccion_empresa" type="text" required autocomplete="street-address" aria-describedby="estado">
+    <input id="direccion_empresa" name="direccion_empresa" type="text" required autocomplete="street-address" aria-describedby="estado p-dir">
+    <p class="pista" id="p-dir">La dirección de la empresa que encabeza la orden de compra. No es la dirección de la obra: esa se anota después, obra por obra.</p>
+    <p class="pista">Si alguno de estos cuatro cambia o lo escribes mal, lo corriges después en Ajustes › Empresa.</p>
   </fieldset>
   <input class="trampa" name="web" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
   <p class="nota" id="nota-obl">* Los campos marcados con asterisco son obligatorios.</p>
   <button class="btn p" type="submit">Crear mi prueba</button>
   <p id="estado" role="status" aria-live="polite"></p>
-  <p class="nota">Te enviaremos un enlace para confirmar tu correo y crear tu prueba. Al usar Kisora aceptas los <a href="/legal/terminos.html">Términos de servicio</a> y la <a href="/legal/privacidad.html">Política de privacidad</a>.</p>
+  <p class="nota">Te enviaremos un enlace para confirmar tu correo y crear tu prueba. Tus datos quedan en una base aparte de la de los demás clientes, en servidores de Santiago de Chile, y los respaldos van cifrados. Te escribimos solo por tu cuenta y por el soporte. Desde Ajustes, Administración descarga cuando quiera un respaldo con la base y los planos. Al usar Kisora aceptas los <a href="/legal/terminos.html">Términos de servicio</a> y la <a href="/legal/privacidad.html">Política de privacidad</a>.</p>
 </form>
 <noscript><p class="nota">Este formulario necesita JavaScript. Escríbenos a soporte@kisora.cl.</p></noscript>
 </div>
