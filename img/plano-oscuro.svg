@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="626 92 734 714" preserveAspectRatio="xMidYMid meet" role="presentation">
+<defs>
+<pattern id="rej" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0v30" fill="none" stroke="rgba(232,233,234,.060)" stroke-width="1"/></pattern>
+<pattern id="ach" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="5" stroke="rgba(232,233,234,.22)" stroke-width="1"/></pattern>
+<pattern id="achm" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="7" stroke="rgba(232,233,234,.16)" stroke-width="1"/></pattern>
+</defs>
+<style>.d{opacity:0;animation:trazar 44s linear infinite}@keyframes trazar{0%{opacity:0}1.2%{opacity:1}85%{opacity:1}93%{opacity:0}100%{opacity:0}}.hoja{transform-box:fill-box;transform-origin:0% 50%;animation:batir 17s ease-in-out infinite alternate}.hoja.b{animation-duration:21s;animation-delay:-6s}@keyframes batir{from{transform:rotate(-16deg)}to{transform:rotate(-74deg)}}.t{font-family:ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace;letter-spacing:.04em}@media (prefers-reduced-motion:reduce){.d{animation:none;opacity:1}.hoja{animation:none;transform:rotate(-74deg)}}</style>
+<rect x="626" y="92" width="734" height="714" fill="url(#rej)"/>
+<rect class="d" style="animation-delay:1.2s" x="649" y="209" width="711" height="502" fill="rgba(232,233,234,.022)"/>
+<line class="d" style="animation-delay:0s" x1="644" y1="134" x2="644" y2="724" stroke="rgba(129,121,255,.42)" stroke-width="1"/>
+<circle class="d" style="animation-delay:0s" cx="645" cy="113" r="13" fill="none" stroke="rgba(129,121,255,.42)" stroke-width="1"/>
+<text class="d t" style="animation-delay:0s" x="645" y="117" font-size="11" fill="rgba(169,164,245,.82)" text-anchor="middle">A</text>
+<line class="d" style="animation-delay:0.2s" x1="794" y1="134" x2="794" y2="724" stroke="rgba(129,121,255,.42)" stroke-width="1"/>
+<circle class="d" style="animation-delay:0.2s" cx="795" cy="113" r="13" fill="none" stroke="rgba(129,121,255,.42)" stroke-width="1"/>
+<text class="d t" style="animation-delay:0.2s" x="795" y="117" font-size="11" fill="rgba(169,164,245,.82)" text-anchor="middle">B</text>
+<line class="d" style="animation-delay:0.4s" x1="944" y1="134" x2="944" y2="724" stroke="rgba(129,121,255,.42)" stroke-width="1"/>
+<circle class="d" style="animation-delay:0.4s" cx="945" cy="113" r="13" fill="none" stroke="rgba(129,121,255,.42)" stroke-width="1"/>
+<text class="d t" style="animation-delay:0.4s" x="945" y="117" font-size="11" fill="rgba(169,164,245,.82)" text-anchor="middle">C</text>
+<line class="d" style="animation-delay:0.6s" x1="1094" y1="134" x2="1094" y2="724" stroke="rgba(129,121,255,.42)" stroke-width="1"/>
+<circle class="d" style="animation-delay:0.6s" cx="1095" cy="113" r="13" fill="none" stroke="rgba(129,121,255,.42)" stroke-width="1"/>
+<text class="d t" style="animation-delay:0.6s" x="1095" y="117" font-size="11" fill="rgba(169,164,245,.82)" text-anchor="middle">D</text>
+<line class="d" style="animation-delay:0.8s" x1="1204" y1="134" x2="1204" y2="724" stroke="rgba(129,121,255,.42)" stroke-width="1"/>
+<circle class="d" style="animation-delay:0.8s" cx="1205" cy="113" r="13" fill="none" stroke="rgba(129,121,255,.42)" stroke-width="1"/>
+<text class="d t" style="animation-delay:0.8s" x="1205" y="117" font-size="11" fill="rgba(169,164,245,.82)" text-anchor="middle">E</text>
+<rect class="d" style="animation-delay:1.6s" x="640" y="200" width="60" height="9" fill="url(#ach)" stroke="rgba(232,233,234,.36)" stroke-width="2"/>
+<rect class="d" style="animation-delay:1.8s" x="780" y="200" width="120" height="9" fill="url(#ach)" stroke="rgba(232,233,234,.36)" stroke-width="2"/>
+<rect class="d" style="animation-delay:2.0s" x="980" y="200" width="140" height="9" fill="url(#ach)" stroke="rgba(232,233,234,.36)" stroke-width="2"/>
+<rect class="d" style="animation-delay:2.2s" x="1190" y="200" width="210" height="9" fill="url(#ach)" stroke="rgba(232,233,234,.36)" stroke-width="2"/>
+<rect class="d" style="animation-delay:2.4s" x="640" y="711" width="120" height="9" fill="url(#ach)" stroke="rgba(232,233,234,.36)" stroke-width="2"/>
+<rect class="d" style="animation-delay:2.6s" x="840" y="711" width="300" height="9" fill="url(#ach)" stroke="rgba(232,233,234,.36)" stroke-width="2"/>
+<rect class="d" style="animation-delay:2.8s" x="1220" y="711" width="180" height="9" fill="url(#ach)" stroke="rgba(232,233,234,.36)" stroke-width="2"/>
+<rect class="d" style="animation-delay:4.4s" x="640" y="430" width="60" height="9" fill="url(#ach)" stroke="rgba(232,233,234,.36)" stroke-width="2"/>
+<rect class="d" style="animation-delay:4.6s" x="740" y="430" width="220" height="9" fill="url(#ach)" stroke="rgba(232,233,234,.36)" stroke-width="2"/>
+<rect class="d" style="animation-delay:4.8s" x="1000" y="430" width="200" height="9" fill="url(#ach)" stroke="rgba(232,233,234,.36)" stroke-width="2"/>
+<rect class="d" style="animation-delay:5.0s" x="940" y="560" width="110" height="9" fill="url(#ach)" stroke="rgba(232,233,234,.36)" stroke-width="2"/>
+<rect class="d" style="animation-delay:5.2s" x="1090" y="560" width="310" height="9" fill="url(#ach)" stroke="rgba(232,233,234,.36)" stroke-width="2"/>
+<rect class="d" style="animation-delay:3.0s" x="640" y="200" width="9" height="100" fill="url(#ach)" stroke="rgba(232,233,234,.36)" stroke-width="2"/>
+<rect class="d" style="animation-delay:3.2s" x="640" y="380" width="9" height="340" fill="url(#ach)" stroke="rgba(232,233,234,.36)" stroke-width="2"/>
+<rect class="d" style="animation-delay:5.6s" x="790" y="200" width="9" height="239" fill="url(#ach)" stroke="rgba(232,233,234,.36)" stroke-width="2"/>
+<rect class="d" style="animation-delay:5.8s" x="940" y="200" width="9" height="60" fill="url(#ach)" stroke="rgba(232,233,234,.36)" stroke-width="2"/>
+<rect class="d" style="animation-delay:6.0s" x="940" y="320" width="9" height="119" fill="url(#ach)" stroke="rgba(232,233,234,.36)" stroke-width="2"/>
+<rect class="d" style="animation-delay:6.2s" x="1200" y="200" width="9" height="239" fill="url(#ach)" stroke="rgba(232,233,234,.36)" stroke-width="2"/>
+<rect class="d" style="animation-delay:6.4s" x="1090" y="430" width="9" height="170" fill="url(#ach)" stroke="rgba(232,233,234,.36)" stroke-width="2"/>
+<rect class="d" style="animation-delay:6.6s" x="1090" y="640" width="9" height="80" fill="url(#ach)" stroke="rgba(232,233,234,.36)" stroke-width="2"/>
+<rect class="d" style="animation-delay:6.8s" x="1310" y="560" width="9" height="160" fill="url(#ach)" stroke="rgba(232,233,234,.36)" stroke-width="2"/>
+<line class="d" style="animation-delay:7.0s" x1="700" y1="201" x2="780" y2="201" stroke="rgba(129,121,255,.52)" stroke-width="1"/>
+<line class="d" style="animation-delay:7.0s" x1="700" y1="208" x2="780" y2="208" stroke="rgba(129,121,255,.52)" stroke-width="1"/>
+<line class="d" style="animation-delay:7.2s" x1="900" y1="201" x2="980" y2="201" stroke="rgba(129,121,255,.52)" stroke-width="1"/>
+<line class="d" style="animation-delay:7.2s" x1="900" y1="208" x2="980" y2="208" stroke="rgba(129,121,255,.52)" stroke-width="1"/>
+<line class="d" style="animation-delay:7.4s" x1="1120" y1="201" x2="1190" y2="201" stroke="rgba(129,121,255,.52)" stroke-width="1"/>
+<line class="d" style="animation-delay:7.4s" x1="1120" y1="208" x2="1190" y2="208" stroke="rgba(129,121,255,.52)" stroke-width="1"/>
+<line class="d" style="animation-delay:7.6s" x1="760" y1="712" x2="840" y2="712" stroke="rgba(129,121,255,.52)" stroke-width="1"/>
+<line class="d" style="animation-delay:7.6s" x1="760" y1="719" x2="840" y2="719" stroke="rgba(129,121,255,.52)" stroke-width="1"/>
+<line class="d" style="animation-delay:7.8s" x1="1140" y1="712" x2="1220" y2="712" stroke="rgba(129,121,255,.52)" stroke-width="1"/>
+<line class="d" style="animation-delay:7.8s" x1="1140" y1="719" x2="1220" y2="719" stroke="rgba(129,121,255,.52)" stroke-width="1"/>
+<line class="d" style="animation-delay:8s" x1="641" y1="300" x2="641" y2="380" stroke="rgba(129,121,255,.52)" stroke-width="1"/>
+<line class="d" style="animation-delay:8s" x1="648" y1="300" x2="648" y2="380" stroke="rgba(129,121,255,.52)" stroke-width="1"/>
+<path class="d" style="animation-delay:8.6s" d="M740 430 A40 40 0 0 1 700 390" fill="none" stroke="rgba(232,233,234,.22)" stroke-width="1"/>
+<g transform="translate(700,430) rotate(0)"><g class="hoja"><rect class="d" style="animation-delay:8.6s" x="0" y="-1" width="40" height="2" fill="rgba(232,233,234,.36)"/></g></g>
+<path class="d" style="animation-delay:9.0s" d="M960 430 A40 40 0 0 1 1000 390" fill="none" stroke="rgba(232,233,234,.22)" stroke-width="1"/>
+<g transform="translate(1000,430) rotate(180)"><g transform="rotate(62)"><rect class="d" style="animation-delay:9.0s" x="0" y="-1" width="40" height="2" fill="rgba(232,233,234,.36)"/></g></g>
+<path class="d" style="animation-delay:9.4s" d="M1090 560 A40 40 0 0 1 1050 600" fill="none" stroke="rgba(232,233,234,.22)" stroke-width="1"/>
+<g transform="translate(1050,560) rotate(0)"><g class="hoja b"><rect class="d" style="animation-delay:9.4s" x="0" y="-1" width="40" height="2" fill="rgba(232,233,234,.36)"/></g></g>
+<path class="d" style="animation-delay:9.8s" d="M1090 600 A40 40 0 0 1 1050 640" fill="none" stroke="rgba(232,233,234,.22)" stroke-width="1"/>
+<g transform="translate(1090,640) rotate(180)"><g transform="rotate(62)"><rect class="d" style="animation-delay:9.8s" x="0" y="-1" width="40" height="2" fill="rgba(232,233,234,.36)"/></g></g>
+<line class="d" style="animation-delay:10.60s" x1="800" y1="448" x2="930" y2="448" stroke="rgba(232,233,234,.36)" stroke-width="1"/>
+<line class="d" style="animation-delay:10.68s" x1="800" y1="461" x2="930" y2="461" stroke="rgba(232,233,234,.36)" stroke-width="1"/>
+<line class="d" style="animation-delay:10.76s" x1="800" y1="474" x2="930" y2="474" stroke="rgba(232,233,234,.36)" stroke-width="1"/>
+<line class="d" style="animation-delay:10.84s" x1="800" y1="487" x2="930" y2="487" stroke="rgba(232,233,234,.36)" stroke-width="1"/>
+<line class="d" style="animation-delay:10.92s" x1="800" y1="500" x2="930" y2="500" stroke="rgba(232,233,234,.36)" stroke-width="1"/>
+<line class="d" style="animation-delay:11.00s" x1="800" y1="513" x2="930" y2="513" stroke="rgba(232,233,234,.36)" stroke-width="1"/>
+<line class="d" style="animation-delay:11.08s" x1="800" y1="526" x2="930" y2="526" stroke="rgba(232,233,234,.36)" stroke-width="1"/>
+<line class="d" style="animation-delay:11.16s" x1="800" y1="539" x2="930" y2="539" stroke="rgba(232,233,234,.36)" stroke-width="1"/>
+<line class="d" style="animation-delay:11.6s" x1="865" y1="448" x2="865" y2="540" stroke="rgba(129,121,255,.42)" stroke-width="1"/>
+<text class="d t" style="animation-delay:11.6s" x="800" y="554" font-size="10" fill="rgba(169,164,245,.82)">8&#215;0.18</text>
+<rect class="d" style="animation-delay:12s" x="949" y="209" width="132" height="26" fill="url(#achm)" stroke="rgba(232,233,234,.36)" stroke-width="1"/>
+<rect class="d" style="animation-delay:12.4s" x="1216" y="216" width="36" height="22" rx="4" fill="none" stroke="rgba(124,196,172,.60)" stroke-width="2"/>
+<rect class="d" style="animation-delay:12.6s" x="1216" y="262" width="24" height="32" rx="11" fill="none" stroke="rgba(124,196,172,.60)" stroke-width="2"/>
+<rect class="d" style="animation-delay:12.8s" x="1216" y="310" width="80" height="100" rx="6" fill="none" stroke="rgba(124,196,172,.60)" stroke-width="2"/>
+<line class="d" style="animation-delay:13.6s" x1="640" y1="176" x2="788" y2="176" stroke="rgba(229,147,67,.52)" stroke-width="1"/>
+<line class="d" style="animation-delay:13.6s" x1="635" y1="181" x2="645" y2="171" stroke="rgba(229,147,67,.52)" stroke-width="2"/>
+<line class="d" style="animation-delay:13.6s" x1="783" y1="181" x2="793" y2="171" stroke="rgba(229,147,67,.52)" stroke-width="2"/>
+<text class="d t" style="animation-delay:13.6s" x="714" y="166" font-size="11" fill="rgba(235,165,96,.92)" text-anchor="middle">3.00</text>
+<line class="d" style="animation-delay:13.8s" x1="790" y1="176" x2="938" y2="176" stroke="rgba(229,147,67,.52)" stroke-width="1"/>
+<line class="d" style="animation-delay:13.8s" x1="785" y1="181" x2="795" y2="171" stroke="rgba(229,147,67,.52)" stroke-width="2"/>
+<line class="d" style="animation-delay:13.8s" x1="933" y1="181" x2="943" y2="171" stroke="rgba(229,147,67,.52)" stroke-width="2"/>
+<text class="d t" style="animation-delay:13.8s" x="864" y="166" font-size="11" fill="rgba(235,165,96,.92)" text-anchor="middle">3.00</text>
+<line class="d" style="animation-delay:14.0s" x1="940" y1="176" x2="1088" y2="176" stroke="rgba(229,147,67,.52)" stroke-width="1"/>
+<line class="d" style="animation-delay:14.0s" x1="935" y1="181" x2="945" y2="171" stroke="rgba(229,147,67,.52)" stroke-width="2"/>
+<line class="d" style="animation-delay:14.0s" x1="1083" y1="181" x2="1093" y2="171" stroke="rgba(229,147,67,.52)" stroke-width="2"/>
+<text class="d t" style="animation-delay:14.0s" x="1014" y="166" font-size="11" fill="rgba(235,165,96,.92)" text-anchor="middle">3.00</text>
+<line class="d" style="animation-delay:14.2s" x1="1090" y1="176" x2="1198" y2="176" stroke="rgba(229,147,67,.52)" stroke-width="1"/>
+<line class="d" style="animation-delay:14.2s" x1="1085" y1="181" x2="1095" y2="171" stroke="rgba(229,147,67,.52)" stroke-width="2"/>
+<line class="d" style="animation-delay:14.2s" x1="1193" y1="181" x2="1203" y2="171" stroke="rgba(229,147,67,.52)" stroke-width="2"/>
+<text class="d t" style="animation-delay:14.2s" x="1144" y="166" font-size="11" fill="rgba(235,165,96,.92)" text-anchor="middle">2.20</text>
+<line class="d" style="animation-delay:14.6s" x1="640" y1="752" x2="1058" y2="752" stroke="rgba(229,147,67,.52)" stroke-width="1"/>
+<line class="d" style="animation-delay:14.6s" x1="635" y1="757" x2="645" y2="747" stroke="rgba(229,147,67,.52)" stroke-width="2"/>
+<line class="d" style="animation-delay:14.6s" x1="1053" y1="757" x2="1063" y2="747" stroke="rgba(229,147,67,.52)" stroke-width="2"/>
+<text class="d t" style="animation-delay:14.6s" x="849" y="768" font-size="11" fill="rgba(235,165,96,.92)" text-anchor="middle">8.40</text>
+<line class="d" style="animation-delay:15.4s" x1="700" y1="466" x2="740" y2="466" stroke="rgba(229,147,67,.52)" stroke-width="1"/>
+<line class="d" style="animation-delay:15.4s" x1="695" y1="471" x2="705" y2="461" stroke="rgba(229,147,67,.52)" stroke-width="2"/>
+<line class="d" style="animation-delay:15.4s" x1="735" y1="471" x2="745" y2="461" stroke="rgba(229,147,67,.52)" stroke-width="2"/>
+<text class="d t" style="animation-delay:15.4s" x="720" y="482" font-size="10" fill="rgba(235,165,96,.92)" text-anchor="middle">0.80</text>
+<line class="d" style="animation-delay:15.8s" x1="960" y1="466" x2="1000" y2="466" stroke="rgba(229,147,67,.52)" stroke-width="1"/>
+<line class="d" style="animation-delay:15.8s" x1="955" y1="471" x2="965" y2="461" stroke="rgba(229,147,67,.52)" stroke-width="2"/>
+<line class="d" style="animation-delay:15.8s" x1="995" y1="471" x2="1005" y2="461" stroke="rgba(229,147,67,.52)" stroke-width="2"/>
+<text class="d t" style="animation-delay:15.8s" x="980" y="482" font-size="10" fill="rgba(235,165,96,.92)" text-anchor="middle">0.80</text>
+<line class="d" style="animation-delay:16.2s" x1="1050" y1="596" x2="1090" y2="596" stroke="rgba(229,147,67,.52)" stroke-width="1"/>
+<line class="d" style="animation-delay:16.2s" x1="1045" y1="601" x2="1055" y2="591" stroke="rgba(229,147,67,.52)" stroke-width="2"/>
+<line class="d" style="animation-delay:16.2s" x1="1085" y1="601" x2="1095" y2="591" stroke="rgba(229,147,67,.52)" stroke-width="2"/>
+<text class="d t" style="animation-delay:16.2s" x="1070" y="612" font-size="10" fill="rgba(235,165,96,.92)" text-anchor="middle">0.80</text>
+<line class="d" style="animation-delay:16.8s" x1="900" y1="286" x2="980" y2="286" stroke="rgba(229,147,67,.52)" stroke-width="1"/>
+<line class="d" style="animation-delay:16.8s" x1="895" y1="291" x2="905" y2="281" stroke="rgba(229,147,67,.52)" stroke-width="2"/>
+<line class="d" style="animation-delay:16.8s" x1="975" y1="291" x2="985" y2="281" stroke="rgba(229,147,67,.52)" stroke-width="2"/>
+<text class="d t" style="animation-delay:16.8s" x="940" y="302" font-size="10" fill="rgba(235,165,96,.92)" text-anchor="middle">1.60</text>
+<line class="d" style="animation-delay:17.0s" x1="1120" y1="286" x2="1190" y2="286" stroke="rgba(229,147,67,.52)" stroke-width="1"/>
+<line class="d" style="animation-delay:17.0s" x1="1115" y1="291" x2="1125" y2="281" stroke="rgba(229,147,67,.52)" stroke-width="2"/>
+<line class="d" style="animation-delay:17.0s" x1="1185" y1="291" x2="1195" y2="281" stroke="rgba(229,147,67,.52)" stroke-width="2"/>
+<text class="d t" style="animation-delay:17.0s" x="1155" y="302" font-size="10" fill="rgba(235,165,96,.92)" text-anchor="middle">1.40</text>
+<line class="d" style="animation-delay:17.8s" x1="799" y1="300" x2="833" y2="282" stroke="rgba(229,147,67,.52)" stroke-width="1"/>
+<text class="d t" style="animation-delay:17.8s" x="838" y="280" font-size="10" fill="rgba(235,165,96,.92)">e=0.18</text>
+<text class="d t" style="animation-delay:18.2s" x="1105" y="506" font-size="10" fill="rgba(169,164,245,.82)">N.P.T. +0.15</text>
+<rect class="d" style="animation-delay:19s" x="1086" y="724" width="270" height="78" fill="#16181B" stroke="rgba(232,233,234,.36)" stroke-width="2"/>
+<line class="d" style="animation-delay:19.3s" x1="1086" y1="748" x2="1356" y2="748" stroke="rgba(232,233,234,.36)" stroke-width="1"/>
+<line class="d" style="animation-delay:19.3s" x1="1086" y1="772" x2="1356" y2="772" stroke="rgba(232,233,234,.36)" stroke-width="1"/>
+<line class="d" style="animation-delay:19.6s" x1="1182" y1="772" x2="1182" y2="802" stroke="rgba(232,233,234,.36)" stroke-width="1"/>
+<line class="d" style="animation-delay:19.6s" x1="1278" y1="772" x2="1278" y2="802" stroke="rgba(232,233,234,.36)" stroke-width="1"/>
+<text class="d t" style="animation-delay:19.3s;letter-spacing:.16em" x="1096" y="742" font-size="12" fill="rgba(232,233,234,.70)">KISORA</text>
+<text class="d t" style="animation-delay:19.6s;letter-spacing:.06em" x="1096" y="765" font-size="10" fill="rgba(232,233,234,.70)">PLANTA TIPO &#8212; UNIDAD A</text>
+<text class="d t" style="animation-delay:19.9s;letter-spacing:.04em" x="1096" y="791" font-size="10" fill="rgba(232,233,234,.70)">ESC 1:50</text>
+<text class="d t" style="animation-delay:19.9s;letter-spacing:.04em" x="1192" y="791" font-size="10" fill="rgba(232,233,234,.70)">L&#193;MINA A-01</text>
+<text class="d t" style="animation-delay:19.9s;letter-spacing:.04em" x="1288" y="791" font-size="10" fill="rgba(232,233,234,.70)">REV 00</text>
+</svg>
