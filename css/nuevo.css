@@ -126,7 +126,5 @@ h2.tag{font:700 .75rem/1.3 var(--m);max-width:none;margin-bottom:14px}
 /* Hero sin foto (se retiro la foto de archivo): el panel «Mi jornada» es la
    columna derecha completa y la planta se ve alrededor. */
 .k-vis{padding-bottom:0}
-.k-vis .k-app{position:static;width:auto;box-shadow:0 30px 70px -30px var(--sh)}
-.k-vis .k-chips{display:flex}
-.k-vis .k-lista li:nth-child(n+3){display:flex}
-@media(max-width:60rem){.k-vis .k-app{margin:0}}
+.k-vis .k-app{position:static;width:min(440px,100%);margin-left:auto;box-shadow:0 30px 70px -30px var(--sh)}
+@media(max-width:60rem){.k-vis .k-app{width:auto;margin:0}}
