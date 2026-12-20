@@ -116,11 +116,11 @@ h2.tag{font:700 .75rem/1.3 var(--m);max-width:none;margin-bottom:14px}
 .resguardo+.form{margin-top:16px}
 .pista{margin:-2px 0 2px;color:var(--mu);font-size:.8rem;line-height:1.45;max-width:58ch}
 
-/* Planta de arquitectura detras del hero. Dibujo decorativo: se traza solo,
-   se detiene con «reducir movimiento» y no aparece en telefono. */
-.k-hero{overflow:hidden}
-.k-plano{position:absolute;top:0;bottom:0;right:max(16px,calc((100% - 1200px)/2));width:auto;height:100%;pointer-events:none;user-select:none;z-index:0;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 30%);mask-image:linear-gradient(to right,transparent 0,#000 30%)}
+/* Planta de arquitectura: fondo fijo decorativo visible en toda la pagina.
+   Se traza solo, se detiene con «reducir movimiento» y no aparece en telefono. */
+.k-plano{position:fixed;top:0;right:max(16px,calc((100% - 1200px)/2));width:auto;height:100vh;pointer-events:none;user-select:none;z-index:0;opacity:.45;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 30%);mask-image:linear-gradient(to right,transparent 0,#000 30%)}
 .k-hero .c{position:relative;z-index:1}
+main,.mast,.pie,.aviso-beta{position:relative;z-index:1}
 @media(max-width:60rem){.k-plano{display:none!important}}
 
 /* Hero sin foto (se retiro la foto de archivo): el panel «Mi jornada» es la
