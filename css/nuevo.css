@@ -36,7 +36,6 @@ h2.tag{font:700 .75rem/1.3 var(--m);max-width:none;margin-bottom:14px}
 .k-vis .k-app{position:absolute;left:-48px;bottom:0;width:min(420px,86%);box-shadow:0 30px 70px -20px #000a}
 .k-vis .k-lista li:nth-child(n+3){display:none}
 .k-vis .k-chips{display:none}
-.k-hz{height:16px;background:repeating-linear-gradient(-45deg,var(--bandac) 0 20px,var(--hz2) 20px 40px)}
 .k-hg h1{font-size:clamp(2.4rem,5vw,4.4rem)}
 /* banda fotográfica */
 .k-band{position:relative;padding:0;overflow:hidden;min-height:clamp(360px,48vw,560px);display:flex;align-items:flex-end}
