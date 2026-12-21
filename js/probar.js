@@ -4,10 +4,12 @@ const f = document.getElementById("alta"), estado = document.getElementById("est
 // El tipo de cuenta determina qué datos se solicitan.
 var datosEmpresa = document.getElementById("datos-empresa");
 var nombres = document.getElementById("nombres"), apellidos = document.getElementById("apellidos");
+var camposPersonales = document.getElementById("campos-personales");
 function actualizarTipo() {
   var esEmpresa = f.tipo.value === "empresa";
   datosEmpresa.hidden = !esEmpresa;
   datosEmpresa.disabled = !esEmpresa;
+  camposPersonales.hidden = esEmpresa;
   nombres.required = apellidos.required = !esEmpresa;
   document.getElementById("ast-nombres").hidden = document.getElementById("ast-apellidos").hidden = esEmpresa;
 }
