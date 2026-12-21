@@ -5,6 +5,10 @@ const f = document.getElementById("alta"), estado = document.getElementById("est
 var datosEmpresa = document.getElementById("datos-empresa");
 var nombres = document.getElementById("nombres"), apellidos = document.getElementById("apellidos");
 var camposPersonales = document.getElementById("campos-personales");
+var unirseEmpresa = document.getElementById("unirse-empresa");
+var codigoEmpresa = document.getElementById("codigo_empresa");
+var cajaClave = document.getElementById("caja-clave");
+var clave = document.getElementById("clave");
 function actualizarTipo() {
   var esEmpresa = f.tipo.value === "empresa";
   datosEmpresa.hidden = !esEmpresa;
@@ -12,8 +16,16 @@ function actualizarTipo() {
   camposPersonales.hidden = esEmpresa;
   nombres.required = apellidos.required = !esEmpresa;
   document.getElementById("ast-nombres").hidden = document.getElementById("ast-apellidos").hidden = esEmpresa;
+  unirseEmpresa.hidden = esEmpresa;
+  if (esEmpresa) { codigoEmpresa.value = ""; actualizarCodigo(); }
+}
+function actualizarCodigo() {
+  var tieneCodigo = codigoEmpresa.value.trim().length > 0;
+  cajaClave.hidden = !tieneCodigo;
+  clave.required = tieneCodigo;
 }
 actualizarTipo();
+codigoEmpresa.addEventListener("input", actualizarCodigo);
 var radios = f.querySelectorAll('input[name="tipo"]');
 for (var i = 0; i < radios.length; i++) radios[i].addEventListener("change", function() {
   actualizarTipo();
@@ -76,6 +88,7 @@ f.addEventListener("submit", async (e) => {
     campo.focus();
   }
   if (!f.correo.checkValidity()) { error(f.correo, "Escribe un correo válido."); return; }
+  var conCodigo = f.tipo.value === "individual" && codigoEmpresa.value.trim().length > 0;
   var requeridos = f.tipo.value === "individual"
     ? [[nombres, "Escribe tus nombres."], [apellidos, "Escribe tus apellidos."]]
     : [[f.empresa, "Escribe el nombre comercial de la empresa."],
@@ -83,10 +96,14 @@ f.addEventListener("submit", async (e) => {
        [rutInput, "Escribe el RUT de la empresa."],
        [f.giro, "Escribe el giro de la empresa."],
        [f.direccion_empresa, "Escribe la dirección de la empresa."]];
+  if (conCodigo) requeridos.push([clave, "Escribe una contraseña de al menos 6 caracteres."]);
   for (var j = 0; j < requeridos.length; j++) {
     if (!requeridos[j][0].value.trim()) {
       error(requeridos[j][0], requeridos[j][1]); return;
     }
+  }
+  if (conCodigo && clave.value.length < 6) {
+    error(clave, "La contraseña debe tener al menos 6 caracteres."); return;
   }
   if (f.tipo.value === "empresa" && !validarRut(rutInput.value.trim())) {
     error(rutInput, "El RUT de empresa no es válido."); return;
@@ -101,7 +118,8 @@ f.addEventListener("submit", async (e) => {
     var r = await fetch("https://alta.kisora.cl/api/alta", { method: "POST", headers: { "Content-Type": "application/json" },
       body: JSON.stringify(datos) });
     var d = await r.json().catch(function() { return {}; });
-    estado.textContent = r.ok ? "Listo. Te enviamos un enlace por correo; si no lo ves, revisa la carpeta de spam. Ábrelo para crear tu prueba." : d.mensaje || "No pudimos crear tu prueba. Intenta de nuevo o escríbenos.";
+    var msgOk = d.mensaje && d.mensaje !== "ok" ? d.mensaje : "Listo. Te enviamos un enlace por correo; si no lo ves, revisa la carpeta de spam. Ábrelo para crear tu prueba.";
+    estado.textContent = r.ok ? msgOk : d.mensaje || "No pudimos crear tu prueba. Intenta de nuevo o escríbenos.";
     if (r.ok) { f.reset(); docEstado.textContent = ""; actualizarTipo(); } else estado.className = "err";
   } catch (err) { estado.className = "err"; estado.textContent = "No pudimos conectar. Intenta de nuevo en unos minutos."; }
   b.disabled = false;
