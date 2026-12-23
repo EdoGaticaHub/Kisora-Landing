@@ -50,16 +50,6 @@
     <label><input type="radio" name="tipo" value="individual" checked> Independiente / por mi cuenta</label>
     <label><input type="radio" name="tipo" value="empresa"> Empresa / constructora</label>
   </fieldset>
-  <div id="unirse-empresa" hidden>
-    <label for="codigo_empresa">Código de empresa (opcional)</label>
-    <input id="codigo_empresa" name="codigo_empresa" type="text" autocomplete="off" autocapitalize="characters" maxlength="8" placeholder="ABCD1234" aria-describedby="p-codigo">
-    <p class="pista" id="p-codigo">Si tu empresa ya usa Kisora, pega aquí el código que te dio tu administrador. Si no tienes código, déjalo vacío y se creará una cuenta individual.</p>
-    <div id="caja-clave" hidden>
-      <label for="clave">Contraseña <span class="ast" aria-hidden="true">*</span></label>
-      <input id="clave" name="clave" type="password" autocomplete="new-password" minlength="6" aria-describedby="p-clave">
-      <p class="pista" id="p-clave">Tu contraseña para entrar a Kisora. Mínimo 6 caracteres.</p>
-    </div>
-  </div>
   <fieldset id="datos-empresa">
     <legend>Datos de la empresa</legend>
     <label for="doc">Cargar un documento de la empresa (opcional)</label>
