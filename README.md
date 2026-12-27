@@ -12,7 +12,7 @@ Abrir http://localhost:8080 (las rutas son absolutas desde la raíz).
 
 ## Publicar
 
-kisora.cl se publica con GitHub Pages: cada push a `main` ejecuta `.github/workflows/pages.yml`, que copia `index.html`, `por-que-kisora.html`, `probar.html`, `404.html`, `error.html`, `css`, `js`, `guias`, `legal`, `img`, `robots.txt` y `sitemap.xml` a `_site`. Una sola vez: Settings > Pages > Source: GitHub Actions; luego Custom domain: kisora.cl y Enforce HTTPS.
+kisora.cl se publica con GitHub Pages: cada push a `main` ejecuta `.github/workflows/pages.yml`, que copia `index.html`, `por-que-kisora.html`, `probar.html`, `404.html`, `error.html`, `css`, `js`, `fonts`, `guias`, `legal`, `img`, `video`, `robots.txt`, `sitemap.xml` y `manifest.webmanifest` a `_site`. Una sola vez: Settings > Pages > Source: GitHub Actions; luego Custom domain: kisora.cl y Enforce HTTPS.
 
 DNS de kisora.cl: registros A a 185.199.108.153, 185.199.109.153, 185.199.110.153 y 185.199.111.153; www como CNAME a edogaticahub.github.io.
 
@@ -38,14 +38,14 @@ La sección «Novedades» de `index.html` (entre las marcas `NOVEDADES`) se gene
 
 ## Plazos
 
-Plan `beta` (el de hoy): 90 días de prueba, 30 de gracia y 60 de solo lectura (decisión 25-11-2026, `docs/ROADMAP.md` del producto); luego se archiva y se elimina. `DIAS_PRUEBA` en `app/licencia.py` del producto (ya en 90); el tope de la beta es de 5 usuarios activos (`app/tope_usuarios.py`). Al lanzar, manda el plan básico: 14 días de prueba, con la misma gracia y solo lectura. Quien active un plan antes de eso conserva sus datos (`activar_cliente.py`).
+Plan `beta` (el de hoy): 90 días de prueba, 30 de gracia y 60 de solo lectura (decisión 25-11-2026, `docs/PENDIENTES.md` del producto); luego se archiva y se elimina. `DIAS_PRUEBA` en `app/licencia.py` del producto (ya en 90); el tope de la beta es de 5 usuarios activos (`app/tope_usuarios.py`). Al lanzar, manda el plan básico: 14 días de prueba, con la misma gracia y solo lectura. Quien active un plan antes de eso conserva sus datos (`activar_cliente.py`).
 
 ## Antes de anunciar (pendientes)
 
-- [ ] **Consejo UX combinado (25-11-2026):** hecho el Doc A (CSS: paleta V3 unificada con la app, solo Inter sin Bricolage, radios 8/12 px, claro como valor base; `js/tema.js` sigue el tema del sistema si no hay preferencia guardada). Pendiente el Doc C (HTML): «Módulos» → «Tipos de obra», siglas de decreto expandidas, condensar secciones (#flujo, #terreno, funciones+integraciones), pricing visible antes del FAQ, narrativa de marca. Detalle en `Kisora-VSC/docs/ROADMAP.md` › Fase J › «Interfaz y landing».
+- [ ] **Consejo UX combinado (25-11-2026):** hecho el Doc A (CSS: paleta V3 unificada con la app, solo Inter sin Bricolage, radios 8/12 px, claro como valor base; `js/tema.js` sigue el tema del sistema si no hay preferencia guardada). Pendiente el Doc C (HTML): «Módulos» → «Tipos de obra», siglas de decreto expandidas, condensar secciones (#flujo, #terreno, funciones+integraciones), pricing visible antes del FAQ, narrativa de marca.
 - [x] Buzón de contacto: `soporte@kisora.cl` (Zoho) en `legal/`, `legal-md/`, `probar.html`, `index.html` y pies; el reemplazo en `utilidades_legal.py` mantiene `contacto@kisora.cl` → `soporte@kisora.cl`.
 - [ ] Revisión de abogado de `legal/` (publicado, pero sin revisar por abogado).
-- [ ] Planes y pago: la landing publica Starter $49.000, Profesional $89.000 y Empresa $149.000 al mes (CLP, más IVA; tabla de `docs/ROADMAP.md` › «Precios decididos»). Los límites de proyectos activos y almacenamiento y el «soporte prioritario» aún no los aplica el producto; el tope de usuarios es `tope.json` (hoy 5). Falta la pasarela de pago, aún sin elegir; el monto del descuento beta se informa al abrir la venta.
+- [ ] Planes y pago: la landing publica Starter $49.000, Profesional $89.000 y Empresa $149.000 al mes (CLP, más IVA). Los límites de proyectos activos y almacenamiento y el «soporte prioritario» aún no los aplica el producto; el tope de usuarios es `tope.json` (hoy 5). Falta la pasarela de pago, aún sin elegir; el monto del descuento beta se informa al abrir la venta.
 - [ ] «Servidores: Oracle Cloud, Santiago» y «Meta de 99 %» salen de `legal-md/`; confirmar que siguen siendo ciertos.
 - [ ] Si se cambian los días de prueba, hay que cambiarlos en `index.html` (hero, ingreso, prueba, FAQ), `probar.html`, `guias/index.html`, `legal-md/terminos.md` y `legal-md/licencia.md` (luego `python3 utilidades_legal.py`), y en `DIAS_PRUEBA` de `app/licencia.py` del producto (ver «Plazos»). Al lanzar, quitar también el aviso «Kisora está en beta» (`.aviso-beta`).
 - [ ] El formulario de `probar.html` depende de `https://alta.kisora.cl/api/alta`; verificar que esté en línea (y con CORS para kisora.cl) antes de anunciar.
@@ -57,7 +57,7 @@ Plan `beta` (el de hoy): 90 días de prueba, 30 de gracia y 60 de solo lectura (
 
 ## Reglas
 
-Sin frameworks ni CDN, fuentes del sistema, sin testimonios ni cifras inventadas, sin prometer lo que el producto no hace.
+Sin frameworks ni CDN, fuente Inter local, sin testimonios ni cifras inventadas, sin prometer lo que el producto no hace.
 
 ## Fuente única del texto legal
 
